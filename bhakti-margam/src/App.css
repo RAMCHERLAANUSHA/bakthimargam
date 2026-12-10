@@ -1,0 +1,215 @@
+
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf0;
+  color: #333;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-container {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+.home-container h1 {
+  color: #8b4513;
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* =========================
+   STOTRA BUTTONS
+========================= */
+
+.stotra-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.stotra-button {
+  display: block;
+  width: 100%;
+  padding: 16px 12px;
+  background: #a0522d;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.stotra-button:hover {
+  background: #713719;
+}
+
+/* =========================
+   INDIVIDUAL STOTRA PAGE
+========================= */
+
+.stotra-page {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px 15px;
+}
+
+.back-button {
+  display: inline-block;
+  color: #8b4513;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.back-button:hover {
+  color: #713719;
+}
+
+.stotra-page h1 {
+  text-align: center;
+  color: #8b4513;
+  font-size: clamp(25px, 5vw, 36px);
+  margin-bottom: 25px;
+}
+
+/* =========================
+   AUDIO PLAYER
+========================= */
+
+.audio-player {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto 25px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #ead8c5;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.audio-player h2 {
+  display: block;
+  color: #8b4513;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.audio-player audio {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* =========================
+   TELUGU STOTRA CONTENT
+========================= */
+
+.stotra-content {
+  background: #ffffff;
+  padding: 25px 18px;
+  border-radius: 12px;
+  border: 1px solid #ead8c5;
+  color: #333;
+  font-size: clamp(17px, 2.5vw, 21px);
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .home-container,
+  .stotra-page {
+    padding: 20px 15px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+  .home-container {
+    padding: 20px 12px;
+  }
+
+  .home-container h1 {
+    font-size: 28px;
+  }
+
+  .stotra-page {
+    padding: 20px 12px;
+  }
+
+  .stotra-button {
+    font-size: 16px;
+    padding: 14px 10px;
+  }
+
+  .audio-player {
+    padding: 15px;
+  }
+
+  .audio-player audio {
+    width: 100%;
+  }
+
+  .stotra-content {
+    padding: 20px 14px;
+    font-size: 17px;
+    line-height: 1.9;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 360px) {
+  .stotra-button {
+    font-size: 15px;
+    padding: 12px 8px;
+  }
+
+  .stotra-content {
+    font-size: 16px;
+    padding: 15px 10px;
+  }
+}
