@@ -157,7 +157,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
               దోహా
               పవన తనయ సంకట హరణ - మంగళ మూరతి రూప్ ।
               రామ లఖన సీతా సహిత - హృదయ బసహు సురభూప్ ॥
-              సియావర రామచంద్రకీ జయ । పవనసుత హనుమానకీ జయ । బోలో భాయీ సబ సంతనకీ జయ ।`,audio:`/audio/hanumanchalisa.mp3`},{id:`govinda-namalu`,title:`గోవింద నామాలు`,content:`గోవిందా హరి గోవిందా |
+              సియావర రామచంద్రకీ జయ । పవనసుత హనుమానకీ జయ । బోలో భాయీ సబ సంతనకీ జయ ।`,audio:`/bakthimargam/audio/hanumanchalisa.mp3`},{id:`govinda-namalu`,title:`గోవింద నామాలు`,content:`గోవిందా హరి గోవిందా |
 గోకులనందన గోవిందా |
 
 శ్రీ శ్రీనివాసా గోవిందా |
@@ -296,7 +296,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 శ్రీ వేంకటేశా గోవిందా || ౨౭
 
 గోవిందా హరి గోవిందా |
-గోకులనందన గోవిందా |`,audio:`/audio/govindanamalu.mp3`},{id:`venkateshwara ashtotharam`,title:`శ్రీ వేంకటేశ్వర అష్టోత్తర శత నామావళి`,content:`ఓం శ్రీ వేంకటేశాయ నమః
+గోకులనందన గోవిందా |`,audio:`/bakthimargam/audio/govindanamalu.mp3`},{id:`venkateshwara ashtotharam`,title:`శ్రీ వేంకటేశ్వర అష్టోత్తర శత నామావళి`,content:`ఓం శ్రీ వేంకటేశాయ నమః
 ఓం శ్రీనివాసాయ నమః
 ఓం లక్ష్మీపతయే నమః
 ఓం అనామయాయ నమః
@@ -415,7 +415,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 ఓం శ్రీవిభవే నమః
 ఓం జగదీశ్వరాయ నమః (108)
 
-ఇతి శ్రీవేంకటేశ్వరాష్టోత్తర శతనామావళిః సంపూర్ణః`,audio:`/audio/venkateshwaraashtotram.mp3`},{id:`Venkateshwara-suprabhatham`,title:`శ్రీ వేంకటేశ్వర సుప్రభాతం`,content:`కౌసల్యా సుప్రజా రామ పూర్వాసంధ్యా ప్రవర్తతే ।
+ఇతి శ్రీవేంకటేశ్వరాష్టోత్తర శతనామావళిః సంపూర్ణః`,audio:`/bakthimargam/audio/venkateshwaraashtotram.mp3`},{id:`Venkateshwara-suprabhatham`,title:`శ్రీ వేంకటేశ్వర సుప్రభాతం`,content:`కౌసల్యా సుప్రజా రామ పూర్వాసంధ్యా ప్రవర్తతే ।
 ఉత్తిష్ఠ నరశార్దూల కర్తవ్యం దైవమాహ్నికమ్ ॥ 1 ॥
 
 ఉత్తిష్ఠోత్తిష్ఠ గోవింద ఉత్తిష్ఠ గరుడధ్వజ ।
@@ -554,7 +554,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 ఇత్థం వృషాచలపతేరిహ సుప్రభాతం
 యే మానవాః ప్రతిదినం పఠితుం ప్రవృత్తాః ।
 తేషాం ప్రభాత సమయే స్మృతిరంగభాజాం
-ప్రజ్ఞాం పరార్థ సులభాం పరమాం ప్రసూతే ॥ 29 ॥`,audio:`/audio/suprabhatam.mp3`},{id:`nama-ramayanam`,title:`నామరామాయణం`,content:`రామ రామ జయ రాజా రామ |
+ప్రజ్ఞాం పరార్థ సులభాం పరమాం ప్రసూతే ॥ 29 ॥`,audio:`/bakthimargam/audio/suprabhatam.mp3`},{id:`nama-ramayanam`,title:`నామరామాయణం`,content:`రామ రామ జయ రాజా రామ |
 రామ రామ జయ సీతా రామ |
 
 బాలకాండం-
@@ -692,7 +692,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 రఘుపతి రాఘవ రాజా రామ |
 పతితపావన సీతా రామ |
 
-ఇతి నామ రామాయణమ్ |`,audio:`/audio/namaramayana.mp3`},{id:`shiva-ashtakam`,title:`శివాష్టకం`,content:`ప్రభుం ప్రాణనాథం విభుం విశ్వనాథం జగన్నాథ నాథం సదానంద భాజామ్ ।
+ఇతి నామ రామాయణమ్ |`,audio:`/bakthimargam/audio/namaramayana.mp3`},{id:`shiva-ashtakam`,title:`శివాష్టకం`,content:`ప్రభుం ప్రాణనాథం విభుం విశ్వనాథం జగన్నాథ నాథం సదానంద భాజామ్ ।
 భవద్భవ్య భూతేశ్వరం భూతనాథం, శివం శంకరం శంభు మీశానమీడే ॥ 1 ॥
 
 గళే రుండమాలం తనౌ సర్పజాలం మహాకాల కాలం గణేశాది పాలమ్ ।
@@ -717,7 +717,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 శ్మశానే వసంతం మనోజం దహంతం, శివం శంకరం శంభు మీశానమీడే ॥ 8 ॥
 
 స్వయం యః ప్రభాతే నరశ్శూల పాణే పఠేత్ స్తోత్రరత్నం త్విహప్రాప్యరత్నమ్ ।
-సుపుత్రం సుధాన్యం సుమిత్రం కళత్రం విచిత్రైస్సమారాధ్య మోక్షం ప్రయాతి ॥`,audio:`/audio/shivaashtakam.mp3`},{id:`Kalabhairavastakam`,title:`కాలభైరవాష్టకం`,content:`దేవరాజ-సేవ్యమాన-పావనాంఘ్రి-పంకజం
+సుపుత్రం సుధాన్యం సుమిత్రం కళత్రం విచిత్రైస్సమారాధ్య మోక్షం ప్రయాతి ॥`,audio:`/bakthimargam/audio/shivaashtakam.mp3`},{id:`Kalabhairavastakam`,title:`కాలభైరవాష్టకం`,content:`దేవరాజ-సేవ్యమాన-పావనాంఘ్రి-పంకజం
 వ్యాళయజ్ఞ-సూత్రమిందు-శేఖరం కృపాకరమ్ ।
 నారదాది-యోగిబృంద-వందితం దిగంబరం
 కాశికాపురాధినాథ కాలభైరవం భజే ॥ 1 ॥
@@ -765,7 +765,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 ఇతి శ్రీమత్పరమహంసపరివ్రాజకాచర్యస్య
 శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య
 శ్రీమచ్ఛంకరభగవతః కృతౌ
-శ్రీ కాలభైరవాష్టకం సంపూర్ణమ్ ।`,audio:`/audio/kalabhairavastakam.mp3`},{id:`shiva-thandavam`,title:`శివ తాండవ స్తోత్రం`,content:`జటాటవీగలజ్జలప్రవాహపావితస్థలే
+శ్రీ కాలభైరవాష్టకం సంపూర్ణమ్ ।`,audio:`/bakthimargam/audio/kalabhairavastakam.mp3`},{id:`shiva-thandavam`,title:`శివ తాండవ స్తోత్రం`,content:`జటాటవీగలజ్జలప్రవాహపావితస్థలే
 గలేవలంబ్య లంబితాం భుజంగతుంగమాలికామ్ ।
 డమడ్డమడ్డమడ్డమన్నినాదవడ్డమర్వయం
 చకార చండతాండవం తనోతు నః శివః శివమ్ ॥ 1 ॥
@@ -838,7 +838,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 పూజావసానసమయే దశవక్త్రగీతం యః
 శంభుపూజనపరం పఠతి ప్రదోషే ।
 తస్య స్థిరాం రథగజేంద్రతురంగయుక్తాం
-లక్ష్మీం సదైవ సుముఖీం ప్రదదాతి శంభుః ॥ 15 ॥`,audio:`/audio/shivathandavam.mp3`},{id:`lingastakam`,title:`లింగాష్టకం`,content:`బ్రహ్మమురారి సురార్చిత లింగం
+లక్ష్మీం సదైవ సుముఖీం ప్రదదాతి శంభుః ॥ 15 ॥`,audio:`/bakthimargam/audio/shivathandavam.mp3`},{id:`lingastakam`,title:`లింగాష్టకం`,content:`బ్రహ్మమురారి సురార్చిత లింగం
 నిర్మలభాసిత శోభిత లింగమ్ ।
 జన్మజ దుఃఖ వినాశక లింగం [వినాశన]
 తత్ప్రణమామి సదాశివ లింగమ్ ॥ 1 ॥
@@ -879,7 +879,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 తత్ప్రణమామి సదాశివ లింగమ్ ॥ 8 ॥
 
 లింగాష్టకమిదం పుణ్యం యః పఠేశ్శివ సన్నిధౌ ।
-శివలోకమవాప్నోతి శివేన సహ మోదతే ॥`,audio:`/audio/lingastakam.mp3`},{id:`Rudrastakam`,title:`రుద్రాష్టకం`,content:`నమామీశమీశాన నిర్వాణరూపం
+శివలోకమవాప్నోతి శివేన సహ మోదతే ॥`,audio:`/bakthimargam/audio/lingastakam.mp3`},{id:`Rudrastakam`,title:`రుద్రాష్టకం`,content:`నమామీశమీశాన నిర్వాణరూపం
 విభుం వ్యాపకం బ్రహ్మవేద-స్వరూపమ్ ।
 నిజం నిర్గుణం నిర్వికల్పం నిరీహం
 చిదాకాశ-మాకాశవాసం భజేఽహమ్ ॥ 1 ॥
@@ -923,7 +923,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 యే పఠంతి నరా భక్త్యా తేషాం శంభుః ప్రసీదతి ॥ 9 ॥
 
 ॥ ఇతి శ్రీరామచరితమానసే ఉత్తరకాండే శ్రీగోస్వామి తులసీదాసకృతం
-శ్రీరుద్రాష్టకం సంపూర్ణమ్ ॥`,audio:`/audio/rudrastakam.mp3`},{id:`Bilvastakam`,title:`బిల్వాష్టకం`,content:`త్రిదళం త్రిగుణాకారం త్రినేత్రం చ త్రియాయుధమ్ ।
+శ్రీరుద్రాష్టకం సంపూర్ణమ్ ॥`,audio:`/bakthimargam/audio/rudrastakam.mp3`},{id:`Bilvastakam`,title:`బిల్వాష్టకం`,content:`త్రిదళం త్రిగుణాకారం త్రినేత్రం చ త్రియాయుధమ్ ।
 త్రిజన్మ పాపసంహారం ఏకబిల్వం శివార్పణమ్ ॥
 
 త్రిశాఖైః బిల్వపత్రైశ్చ అచ్ఛిద్రైః కోమలైః శుభైః ।
@@ -993,7 +993,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 ఉమయా సహ దేవేశం వాహనం నందిశంకరమ్ ।
 ముచ్యతే సర్వపాపేభ్యో ఏకబిల్వం శివార్పితమ్ ॥ 8 ॥
 
-ఇతి శ్రీ బిల్వాష్టకమ్ ॥`,audio:`/audio/bilvastakam.mp3`},{id:`durgastakam`,title:`శ్రీ దుర్గాష్టకం`,content:`కాత్యాయని మహామాయే ఖడ్గబాణధనుర్ధరే |
+ఇతి శ్రీ బిల్వాష్టకమ్ ॥`,audio:`/bakthimargam/audio/bilvastakam.mp3`},{id:`durgastakam`,title:`శ్రీ దుర్గాష్టకం`,content:`కాత్యాయని మహామాయే ఖడ్గబాణధనుర్ధరే |
 ఖడ్గధారిణి చండి శ్రీ దుర్గాదేవి నమోఽస్తు తే || ౧ ||
 
 వసుదేవసుతే కాళి వాసుదేవసహోదరి |
@@ -1020,7 +1020,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 దుర్గాష్టకమిదం పుణ్యం భక్తితో యః పఠేన్నరః |
 సర్వకామమవాప్నోతి దుర్గాలోకం స గచ్ఛతి || ౯ ||
 
-ఇతి శ్రీ దుర్గాష్టకమ్ |`,audio:`/audio/durgastakam.mp3`},{id:`Vishnu-sahasra-namam`,title:`శ్రీ విష్ణు సహస్ర నామ స్తోత్రం`,content:`ఓం శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ ।
+ఇతి శ్రీ దుర్గాష్టకమ్ |`,audio:`/bakthimargam/audio/durgastakam.mp3`},{id:`Vishnu-sahasra-namam`,title:`శ్రీ విష్ణు సహస్ర నామ స్తోత్రం`,content:`ఓం శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ ।
 ప్రసన్నవదనం ధ్యాయేత్ సర్వవిఘ్నోపశాంతయే ॥ 1 ॥
 
 యస్యద్విరదవక్త్రాద్యాః పారిషద్యాః పరః శతమ్ ।
@@ -1630,7 +1630,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
 ఇతి శ్రీ మహాభారతే శతసాహస్రికాయాం సంహితాయాం వైయాసిక్యామనుశాసన పర్వాంతర్గత ఆనుశాసనిక పర్వణి, మోక్షధర్మే భీష్మ యుధిష్ఠిర సంవాదే శ్రీ విష్ణోర్దివ్య సహస్రనామ స్తోత్రం నామైకోన పంచ శతాధిక శతతమోధ్యాయః ॥
 శ్రీ విష్ణు సహస్రనామ స్తోత్రం సమాప్తమ్ ॥
-ఓం తత్సత్ సర్వం శ్రీ కృష్ణార్పణమస్తు ॥`,audio:`/audio/vishnusahasranamam.mp3`},{id:`Lalitha-sahasra-namam`,title:`శ్రీ లలితా సహస్ర నామ స్తోత్రం`,content:`ఓమ్ ॥
+ఓం తత్సత్ సర్వం శ్రీ కృష్ణార్పణమస్తు ॥`,audio:`/bakthimargam/audio/vishnusahasranamam.mp3`},{id:`Lalitha-sahasra-namam`,title:`శ్రీ లలితా సహస్ర నామ స్తోత్రం`,content:`ఓమ్ ॥
 
 అస్య శ్రీ లలితా దివ్య సహస్రనామ స్తోత్ర మహామంత్రస్య, వశిన్యాది వాగ్దేవతా ఋషయః, అనుష్టుప్ ఛందః, శ్రీ లలితా పరాభట్టారికా మహా త్రిపుర సుందరీ దేవతా, ఐం బీజం, క్లీం శక్తిః, సౌః కీలకం, మమ ధర్మార్థ కామ మోక్ష చతుర్విధ ఫలపురుషార్థ సిద్ధ్యర్థే లలితా త్రిపురసుందరీ పరాభట్టారికా సహస్ర నామ జపే వినియోగః
 
@@ -2227,7 +2227,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 సింధూరారుణ విగ్రహాం త్రిణయనాం మాణిక్య మౌళిస్ఫుర-
 త్తారానాయక శేఖరాం స్మితముఖీ మాపీన వక్షోరుహామ్ ।
 పాణిభ్యా మలిపూర్ణ రత్న చషకం రక్తోత్పలం బిభ్రతీం
-సౌమ్యాం రత్నఘటస్థ రక్త చరణాం ధ్యాయేత్పరామంబికామ్ ॥`,audio:`/audio/lalitha.mp3`},{id:`kanakadhara-stotram`,title:`కనకధారా స్తోత్రం`,content:`వందే వందారు మందారమిందిరానందకందలమ్ ।
+సౌమ్యాం రత్నఘటస్థ రక్త చరణాం ధ్యాయేత్పరామంబికామ్ ॥`,audio:`/bakthimargam/audio/lalitha.mp3`},{id:`kanakadhara-stotram`,title:`కనకధారా స్తోత్రం`,content:`వందే వందారు మందారమిందిరానందకందలమ్ ।
 అమందానందసందోహ బంధురం సింధురాననమ్ ॥
 
 అంగం హరేః పులకభూషణమాశ్రయంతీ
@@ -2338,7 +2338,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 సువర్ణధారాస్తోత్రం యచ్ఛంకరాచార్య నిర్మితమ్ ।
 త్రిసంధ్యం యః పఠేన్నిత్యం స కుబేరసమో భవేత్ ॥
 
-ఇతి శ్రీమత్పరమహంసపరివ్రాజకాచార్యస్య శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య శ్రీమచ్ఛంకరభగవతః కృతౌ కనకధారాస్తోత్రం సంపూర్ణమ్ ।`,audio:`/audio/kanakadhara.mp3`},{id:`varahi-kavacham`,title:`వారాహీ కవచం`,content:`అస్య శ్రీవారాహీకవచస్య త్రిలోచన ఋషిః, అనుష్టుప్ ఛందః, శ్రీవారాహీ దేవతా, ఓం బీజం, గ్లౌం శక్తిః, స్వాహేతి కీలకం, మమ సర్వశత్రునాశనార్థే జపే వినియోగః ॥
+ఇతి శ్రీమత్పరమహంసపరివ్రాజకాచార్యస్య శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య శ్రీమచ్ఛంకరభగవతః కృతౌ కనకధారాస్తోత్రం సంపూర్ణమ్ ।`,audio:`/bakthimargam/audio/kanakadhara.mp3`},{id:`varahi-kavacham`,title:`వారాహీ కవచం`,content:`అస్య శ్రీవారాహీకవచస్య త్రిలోచన ఋషిః, అనుష్టుప్ ఛందః, శ్రీవారాహీ దేవతా, ఓం బీజం, గ్లౌం శక్తిః, స్వాహేతి కీలకం, మమ సర్వశత్రునాశనార్థే జపే వినియోగః ॥
 
 ధ్యానమ్ ।
 ధ్యాత్వేంద్రనీలవర్ణాభాం చంద్రసూర్యాగ్నిలోచనామ్ ।
@@ -2386,4 +2386,4 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 మాతా పుత్రం యథా వత్సం ధేనుః పక్ష్మేవ లోచనమ్ ।
 తథాంగమేవ వారాహీ రక్షా రక్షాతి సర్వదా ॥ 15 ॥
 
-ఇతి శ్రీరుద్రయామలతంత్రే శ్రీ వారాహీ కవచమ్ ॥`,audio:`/audio/varahikavacham.mp3`}],Un=o((e=>{var t=Symbol.for(`react.transitional.element`);function n(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.jsx=n,e.jsxs=n})),j=o(((e,t)=>{t.exports=Un()}))();function Wn(){return(0,j.jsxs)(`div`,{className:`home-container`,children:[(0,j.jsx)(`h1`,{children:`భక్తి మార్గం`}),(0,j.jsx)(`p`,{className:`subtitle`,children:`Select your devotional prayer`}),(0,j.jsx)(`div`,{className:`stotra-list`,children:Hn.map(e=>(0,j.jsx)(jn,{to:`/${e.id}`,className:`stotra-button`,children:e.title},e.id))})]})}function Gn(){let{id:e}=St(),t=Hn.find(t=>t.id===e);return t?(0,j.jsxs)(`div`,{className:`stotra-page`,children:[(0,j.jsx)(jn,{to:`/`,className:`back-button`,children:`← Back to Home`}),(0,j.jsx)(`h1`,{children:t.title}),(0,j.jsx)(`div`,{className:`audio-player`,children:(0,j.jsxs)(`audio`,{controls:!0,preload:`metadata`,children:[(0,j.jsx)(`source`,{src:t.audio,type:`audio/mpeg`}),`Your browser does not support audio.`]})}),(0,j.jsx)(`div`,{className:`stotra-content`,children:t.content})]}):(0,j.jsx)(`h2`,{children:`Page Not Found`})}function Kn(){return(0,j.jsx)(An,{basename:`/bakthimargam/`,children:(0,j.jsxs)(Kt,{children:[(0,j.jsx)(Wt,{path:`/`,element:(0,j.jsx)(Wn,{})}),(0,j.jsx)(Wt,{path:`/:id`,element:(0,j.jsx)(Gn,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,j.jsx)(_.StrictMode,{children:(0,j.jsx)(Kn,{})}));
+ఇతి శ్రీరుద్రయామలతంత్రే శ్రీ వారాహీ కవచమ్ ॥`,audio:`/bakthimargam/audio/varahikavacham.mp3`}],Un=o((e=>{var t=Symbol.for(`react.transitional.element`);function n(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.jsx=n,e.jsxs=n})),j=o(((e,t)=>{t.exports=Un()}))();function Wn(){return(0,j.jsxs)(`div`,{className:`home-container`,children:[(0,j.jsx)(`h1`,{children:`భక్తి మార్గం`}),(0,j.jsx)(`p`,{className:`subtitle`,children:`Select your devotional prayer`}),(0,j.jsx)(`div`,{className:`stotra-list`,children:Hn.map(e=>(0,j.jsx)(jn,{to:`/${e.id}`,className:`stotra-button`,children:e.title},e.id))}),(0,j.jsx)(`p`,{className:`developer-name`,children:`Developed by Ramcherla Anusha`})]})}function Gn(){let{id:e}=St(),t=Hn.find(t=>t.id===e);return t?(0,j.jsxs)(`div`,{className:`stotra-page`,children:[(0,j.jsx)(jn,{to:`/`,className:`back-button`,children:`← Back to Home`}),(0,j.jsx)(`h1`,{children:t.title}),(0,j.jsx)(`div`,{className:`audio-player`,children:(0,j.jsxs)(`audio`,{controls:!0,preload:`metadata`,children:[(0,j.jsx)(`source`,{src:t.audio,type:`audio/mpeg`}),`Your browser does not support audio.`]})}),(0,j.jsx)(`div`,{className:`stotra-content`,children:t.content})]}):(0,j.jsx)(`h2`,{children:`Page Not Found`})}function Kn(){return(0,j.jsx)(An,{basename:`/bakthimargam/`,children:(0,j.jsxs)(Kt,{children:[(0,j.jsx)(Wt,{path:`/`,element:(0,j.jsx)(Wn,{})}),(0,j.jsx)(Wt,{path:`/:id`,element:(0,j.jsx)(Gn,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,j.jsx)(_.StrictMode,{children:(0,j.jsx)(Kn,{})}));
