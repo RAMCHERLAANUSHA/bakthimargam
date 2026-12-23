@@ -24,15 +24,15 @@ function StotraPage() {
     return <h2>Page Not Found</h2>;
   }
 
-  const title =
-    language === "telugu"
-      ? stotra.teluguTitle
-      : stotra.englishTitle;
+  const isEnglish = language === "english";
 
-  const content =
-    language === "telugu"
-      ? stotra.teluguContent
-      : stotra.englishContent;
+  const title = isEnglish
+    ? stotra.englishTitle
+    : stotra.teluguTitle;
+
+  const content = isEnglish
+    ? stotra.englishContent
+    : stotra.teluguContent;
 
   const changeLanguage = (selectedLanguage) => {
     setLanguage(selectedLanguage);
@@ -43,21 +43,23 @@ function StotraPage() {
     <div className="stotra-page">
 
       <Link to="/" className="back-button">
-        ← Back to Home
+        {isEnglish ? "← Back to Home" : "← హోమ్‌కు తిరిగి వెళ్ళండి"}
       </Link>
 
-      <h1>భక్తి మార్గం</h1>
+      <h1>
+        {isEnglish ? "Bhakti Margam" : "భక్తి మార్గం"}
+      </h1>
 
       <div className="language-tabs">
         <button
-          className={language === "telugu" ? "tab active" : "tab"}
+          className={!isEnglish ? "tab active" : "tab"}
           onClick={() => changeLanguage("telugu")}
         >
           తెలుగు
         </button>
 
         <button
-          className={language === "english" ? "tab active" : "tab"}
+          className={isEnglish ? "tab active" : "tab"}
           onClick={() => changeLanguage("english")}
         >
           English
