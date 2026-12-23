@@ -43,7 +43,7 @@ function StotraPage() {
     <div className="stotra-page">
 
       <Link to="/" className="back-button">
-        {isEnglish ? "← Back to Home" : "← హోమ్‌కు తిరిగి వెళ్ళండి"}
+        { "← Back to Home"}
       </Link>
 
       <h1>
