@@ -2386,4 +2386,164 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 మాతా పుత్రం యథా వత్సం ధేనుః పక్ష్మేవ లోచనమ్ ।
 తథాంగమేవ వారాహీ రక్షా రక్షాతి సర్వదా ॥ 15 ॥
 
-ఇతి శ్రీరుద్రయామలతంత్రే శ్రీ వారాహీ కవచమ్ ॥`,audio:`/bakthimargam/audio/varahikavacham.mp3`}],Un=o((e=>{var t=Symbol.for(`react.transitional.element`);function n(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.jsx=n,e.jsxs=n})),j=o(((e,t)=>{t.exports=Un()}))();function Wn(){return(0,j.jsxs)(`div`,{className:`home-container`,children:[(0,j.jsx)(`h1`,{children:`భక్తి మార్గం`}),(0,j.jsx)(`p`,{className:`subtitle`,children:`Select your devotional prayer`}),(0,j.jsx)(`div`,{className:`stotra-list`,children:Hn.map(e=>(0,j.jsx)(jn,{to:`/${e.id}`,className:`stotra-button`,children:e.title},e.id))}),(0,j.jsx)(`p`,{className:`developer-name`,children:`Developed by Ramcherla Anusha`})]})}function Gn(){let{id:e}=St(),t=Hn.find(t=>t.id===e);return t?(0,j.jsxs)(`div`,{className:`stotra-page`,children:[(0,j.jsx)(jn,{to:`/`,className:`back-button`,children:`← Back to Home`}),(0,j.jsx)(`h1`,{children:t.title}),(0,j.jsx)(`div`,{className:`audio-player`,children:(0,j.jsxs)(`audio`,{controls:!0,preload:`metadata`,children:[(0,j.jsx)(`source`,{src:t.audio,type:`audio/mpeg`}),`Your browser does not support audio.`]})}),(0,j.jsx)(`div`,{className:`stotra-content`,children:t.content})]}):(0,j.jsx)(`h2`,{children:`Page Not Found`})}function Kn(){return(0,j.jsx)(An,{basename:`/bakthimargam/`,children:(0,j.jsxs)(Kt,{children:[(0,j.jsx)(Wt,{path:`/`,element:(0,j.jsx)(Wn,{})}),(0,j.jsx)(Wt,{path:`/:id`,element:(0,j.jsx)(Gn,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,j.jsx)(_.StrictMode,{children:(0,j.jsx)(Kn,{})}));
+ఇతి శ్రీరుద్రయామలతంత్రే శ్రీ వారాహీ కవచమ్ ॥`,audio:`/bakthimargam/audio/varahikavacham.mp3`},{id:`shani-stotram`,title:`శని స్తోత్రం`,content:`నమః కృష్ణాయ నీలాయ శిఖిఖండనిభాయ చ ।
+నమో నీలమధూకాయ నీలోత్పలనిభాయ చ ॥ 1 ॥
+
+నమో నిర్మాంసదేహాయ దీర్ఘశ్రుతిజటాయ చ ।
+నమో విశాలనేత్రాయ శుష్కోదర భయానక ॥ 2 ॥
+
+నమః పౌరుషగాత్రాయ స్థూలరోమాయ తే నమః ।
+నమో నిత్యం క్షుధార్తాయ నిత్యతృప్తాయ తే నమః ॥ 3 ॥
+
+నమో ఘోరాయ రౌద్రాయ భీషణాయ కరాళినే ।
+నమో దీర్ఘాయ శుష్కాయ కాలదంష్ట్ర నమోఽస్తు తే ॥ 4 ॥
+
+నమస్తే ఘోరరూపాయ దుర్నిరీక్ష్యాయ తే నమః ।
+నమస్తే సర్వభక్షాయ వలీముఖ నమోఽస్తు తే ॥ 5 ॥
+
+సూర్యపుత్త్ర నమస్తేఽస్తు భాస్వరోభయదాయినే ।
+అధోదృష్టే నమస్తేఽస్తు సంవర్తక నమోఽస్తు తే ॥ 6 ॥
+
+నమో మందగతే తుభ్యం నిష్ప్రభాయ నమోనమః ।
+తపసా జ్ఞానదేహాయ నిత్యయోగరతాయ చ ॥ 7 ॥
+
+జ్ఞానచక్షుర్నమస్తేఽస్తు కాశ్యపాత్మజసూనవే ।
+తుష్టో దదాసి రాజ్యం త్వం క్రుద్ధో హరసి తత్‍ క్షణాత్ ॥ 8 ॥
+
+దేవాసురమనుష్యాశ్చ సిద్ధవిద్యాధరోరగాః ।
+త్వయావలోకితాస్సౌరే దైన్యమాశువ్రజంతితే ॥ 9 ॥
+
+బ్రహ్మా శక్రోయమశ్చైవ మునయః సప్తతారకాః ।
+రాజ్యభ్రష్టాః పతంతీహ తవ దృష్ట్యాఽవలోకితః ॥ 10 ॥
+
+త్వయాఽవలోకితాస్తేఽపి నాశం యాంతి సమూలతః ।
+ప్రసాదం కురు మే సౌరే ప్రణత్వాహిత్వమర్థితః ॥ 11 ॥`,audio:`/bakthimargam/audio/shani_stotram.mp3`},{id:`makuta-dharana`,title:`మకుట ధారణ సర్గ పారాయణం`,content:`బ్రహ్మణా నిర్మితం పూర్వం కిరీటం రత్నశోభితమ్ |
+అభిషిక్తః పురా యేన మనుస్తం దీప్తతేజసమ్ || 1 ||
+
+తస్యాన్వవాయే రాజానః క్రమాద్యేనాభిషేచితాః |
+సభాయాం హేమక్లుప్తాయాం శోభితాయాం మహాధనైః || 2 ||
+
+రత్నైర్నానావిధైశ్చైవ చిత్రితాయాం సుశోభనైః |
+నానారత్నమయే పీఠే కల్పయిత్వా యథావిధి || 3 ||
+
+కిరీటేన తతః పశ్చాద్వసిష్ఠేన మహాత్మనా |
+ఋత్విగ్భిర్భూషణైశ్చైవ సమయోక్ష్యత రాఘవః || 4 ||`,audio:`/bakthimargam/audio/makuta_dharana.mp3`},{id:`laxmi-ashtotram`,title:`శ్రీ మహా లక్ష్మీ అష్టోత్తర శత నామావళి`,content:`ఓం ప్రకృత్యై నమః
+ఓం వికృత్యై నమః
+ఓం విద్యాయై నమః
+ఓం సర్వభూత హితప్రదాయై నమః
+ఓం శ్రద్ధాయై నమః
+ఓం విభూత్యై నమః
+ఓం సురభ్యై నమః
+ఓం పరమాత్మికాయై నమః
+ఓం వాచే నమః
+ఓం పద్మాలయాయై నమః (10)
+
+ఓం పద్మాయై నమః
+ఓం శుచయే నమః
+ఓం స్వాహాయై నమః
+ఓం స్వధాయై నమః
+ఓం సుధాయై నమః
+ఓం ధన్యాయై నమః
+ఓం హిరణ్మయ్యై నమః
+ఓం లక్ష్మ్యై నమః
+ఓం నిత్యపుష్టాయై నమః
+ఓం విభావర్యై నమః (20)
+
+ఓం అదిత్యై నమః
+ఓం దిత్యై నమః
+ఓం దీప్తాయై నమః [దీపాయై నమః]
+ఓం వసుధాయై నమః
+ఓం వసుధారిణ్యై నమః
+ఓం కమలాయై నమః
+ఓం కాంతాయై నమః
+ఓం కామాక్ష్యై నమః
+ఓం క్షీరోదసంభవాయై నమః
+ఓం అనుగ్రహపరాయై నమః (30)
+
+ఓం బుద్ధయే నమః
+ఓం అనఘాయై నమః
+ఓం హరివల్లభాయై నమః
+ఓం అశోకాయై నమః
+ఓం అమృతాయై నమః
+ఓం దీప్తాయై నమః [దీపాయై నమః]
+ఓం లోకశోక వినాశిన్యై నమః
+ఓం ధర్మనిలయాయై నమః
+ఓం కరుణాయై నమః
+ఓం లోకమాత్రే నమః (40)
+
+ఓం పద్మప్రియాయై నమః
+ఓం పద్మహస్తాయై నమః
+ఓం పద్మాక్ష్యై నమః
+ఓం పద్మసుందర్యై నమః
+ఓం పద్మోద్భవాయై నమః
+ఓం పద్మముఖ్యై నమః
+ఓం పద్మనాభప్రియాయై నమః
+ఓం రమాయై నమః
+ఓం పద్మమాలాధరాయై నమః
+ఓం దేవ్యై నమః (50)
+
+ఓం పద్మిన్యై నమః
+ఓం పద్మగంధిన్యై నమః
+ఓం పుణ్యగంధాయై నమః
+ఓం సుప్రసన్నాయై నమః
+ఓం ప్రసాదాభిముఖ్యై నమః
+ఓం ప్రభాయై నమః
+ఓం చంద్రవదనాయై నమః
+ఓం చంద్రాయై నమః
+ఓం చంద్రసహోదర్యై నమః
+ఓం చతుర్భుజాయై నమః (60)
+
+ఓం చంద్రరూపాయై నమః
+ఓం ఇందిరాయై నమః
+ఓం ఇందుశీతలాయై నమః
+ఓం ఆహ్లాదజనన్యై నమః
+ఓం పుష్ట్యై నమః
+ఓం శివాయై నమః
+ఓం శివకర్యై నమః
+ఓం సత్యై నమః
+ఓం విమలాయై నమః
+ఓం విశ్వజనన్యై నమః (70)
+
+ఓం తుష్టయే నమః
+ఓం దారిద్ర్యనాశిన్యై నమః
+ఓం ప్రీతిపుష్కరిణ్యై నమః
+ఓం శాంతాయై నమః
+ఓం శుక్లమాల్యాంబరాయై నమః
+ఓం శ్రియై నమః
+ఓం భాస్కర్యై నమః
+ఓం బిల్వనిలయాయై నమః
+ఓం వరారోహాయై నమః
+ఓం యశస్విన్యై నమః (80)
+
+ఓం వసుంధరాయై నమః
+ఓం ఉదారాంగాయై నమః
+ఓం హరిణ్యై నమః
+ఓం హేమమాలిన్యై నమః
+ఓం ధనధాన్య కర్యై నమః
+ఓం సిద్ధయే నమః
+ఓం స్త్రైణసౌమ్యాయై [సదాసౌమ్యాయై] నమః
+ఓం శుభప్రదాయై నమః
+ఓం నృపవేశ్మగతాయై నమః
+ఓం నందాయై నమః (90)
+
+ఓం వరలక్ష్మ్యై నమః
+ఓం వసుప్రదాయై నమః
+ఓం శుభాయై నమః
+ఓం హిరణ్యప్రాకారాయై నమః
+ఓం సముద్ర తనయాయై నమః
+ఓం జయాయై నమః
+ఓం మంగళాయై దేవ్యై నమః
+ఓం విష్ణు వక్షఃస్థల స్థితాయై నమః
+ఓం విష్ణుపత్న్యై నమః
+ఓం ప్రసన్నాక్ష్యై నమః (100)
+
+ఓం నారాయణ సమాశ్రితాయై నమః
+ఓం దారిద్ర్య ధ్వంసిన్యై నమః
+ఓం సర్వోపద్రవ వారిణ్యై నమః
+ఓం నవదుర్గాయై నమః
+ఓం మహాకాళ్యై నమః
+ఓం బ్రహ్మ విష్ణు శివాత్మికాయై నమః
+ఓం త్రికాల జ్ఞాన సంపన్నాయై నమః
+ఓం భువనేశ్వర్యై నమః (108)
+
+ఇతి శ్రీలక్ష్మ్యష్టోత్తరశతనామావళి సమాప్తమ్.`,audio:`/bakthimargam/audio/laxmi_ashtotram.wav`}],Un=o((e=>{var t=Symbol.for(`react.transitional.element`);function n(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.jsx=n,e.jsxs=n})),j=o(((e,t)=>{t.exports=Un()}))();function Wn(){return(0,j.jsxs)(`div`,{className:`home-container`,children:[(0,j.jsx)(`h1`,{children:`భక్తి మార్గం`}),(0,j.jsx)(`p`,{className:`subtitle`,children:`Select your devotional prayer`}),(0,j.jsx)(`div`,{className:`stotra-list`,children:Hn.map(e=>(0,j.jsx)(jn,{to:`/${e.id}`,className:`stotra-button`,children:e.title},e.id))}),(0,j.jsx)(`p`,{className:`developer-name`,children:`Developed by Ramcherla Anusha`})]})}function Gn(){let{id:e}=St(),t=Hn.find(t=>t.id===e);return t?(0,j.jsxs)(`div`,{className:`stotra-page`,children:[(0,j.jsx)(jn,{to:`/`,className:`back-button`,children:`← Back to Home`}),(0,j.jsx)(`h1`,{children:t.title}),(0,j.jsx)(`div`,{className:`audio-player`,children:(0,j.jsxs)(`audio`,{controls:!0,preload:`metadata`,children:[(0,j.jsx)(`source`,{src:t.audio,type:`audio/mpeg`}),`Your browser does not support audio.`]})}),(0,j.jsx)(`div`,{className:`stotra-content`,children:t.content})]}):(0,j.jsx)(`h2`,{children:`Page Not Found`})}function Kn(){return(0,j.jsx)(An,{basename:`/bakthimargam/`,children:(0,j.jsxs)(Kt,{children:[(0,j.jsx)(Wt,{path:`/`,element:(0,j.jsx)(Wn,{})}),(0,j.jsx)(Wt,{path:`/:id`,element:(0,j.jsx)(Gn,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,j.jsx)(_.StrictMode,{children:(0,j.jsx)(Kn,{})}));
