@@ -6,6 +6,8 @@ function Home() {
   return (
     <div className="home-container">
       <h1>భక్తి మార్గం</h1>
+
+
       <p className="subtitle">Select your devotional prayer</p>
 
       <div className="stotra-list">
@@ -19,6 +21,10 @@ function Home() {
           </Link>
         ))}
       </div>
+
+      <p className="developer-name">
+        Developed by Ramcherla Anusha
+      </p>
     </div>
   );
 }
