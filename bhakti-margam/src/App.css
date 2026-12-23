@@ -33,6 +33,39 @@ body {
   margin-bottom: 10px;
 }
 
+/* =========================
+   LANGUAGE TABS
+========================= */
+
+.language-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.tab {
+  padding: 10px 28px;
+  border: 1px solid #8b4513;
+  border-radius: 25px;
+  background: #fffaf0;
+  color: #8b4513;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.tab:hover {
+  background: #ead6b8;
+}
+
+.tab.active {
+  background: #8b4513;
+  color: white;
+  border-color: #8b4513;
+}
+
 .subtitle {
   color: #666;
   margin-bottom: 25px;
@@ -131,7 +164,7 @@ body {
 }
 
 /* =========================
-   TELUGU STOTRA CONTENT
+   STOTRA CONTENT
 ========================= */
 
 .stotra-content {
@@ -148,6 +181,17 @@ body {
   max-width: 100%;
   margin: 0 auto;
   text-align: left;
+}
+
+/* =========================
+   DEVELOPER NAME
+========================= */
+
+.developer-name {
+  margin-top: 30px;
+  color: #777;
+  font-size: 14px;
+  text-align: center;
 }
 
 /* =========================
@@ -172,6 +216,16 @@ body {
 
   .home-container h1 {
     font-size: 28px;
+  }
+
+  .language-tabs {
+    gap: 10px;
+    margin: 18px 0;
+  }
+
+  .tab {
+    padding: 9px 24px;
+    font-size: 15px;
   }
 
   .stotra-page {
@@ -206,6 +260,11 @@ body {
   .stotra-button {
     font-size: 15px;
     padding: 12px 8px;
+  }
+
+  .tab {
+    padding: 8px 20px;
+    font-size: 14px;
   }
 
   .stotra-content {

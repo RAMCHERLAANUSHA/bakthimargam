@@ -1,18 +1,29 @@
-
 const stotras = [
   {
     id: "gayatri-mantram",
-    title: "శ్రీ గాయత్రీ మంత్రం",
-    content: `ఓం భూర్భువస్సువః |
+
+    // Telugu
+    teluguTitle: "శ్రీ గాయత్రీ మంత్రం",
+    teluguContent: `ఓం భూర్భువస్సువః |
 తత్సవితుర్వరేణ్యం |
 భర్గో దేవస్య ధీమహి |
 ధియో యో నః ప్రచోదయాత్ ||`,
-    audio: `${import.meta.env.BASE_URL}audio/gayatrimantram.mp3`
-},
+
+    // English
+    englishTitle: "Sri Gayatri Mantram",
+    englishContent: `Om Bhur Bhuvah Suvaha |
+Tat Savitur Varenyam |
+Bhargo Devasya Dheemahi |
+Dhiyo Yo Nah Prachodayat ||`,
+
+    audio: `${import.meta.env.BASE_URL}audio/gayatrimantram.mp3`,
+  },
+  // ==============================================================================================================================================
   {
     id: "hanuman-chalisa",
-    title: "హనుమాన్ చాలీసా",
-    content: `దోహా
+    teluguTitle: "హనుమాన్ చాలీసా",
+    teluguContent: `
+            దోహా
               శ్రీ గురు చరణ సరోజ రజ నిజమన ముకుర సుధారి ।
               వరణౌ రఘువర విమలయశ జో దాయక ఫలచారి ॥
               బుద్ధిహీన తనుజానికై సుమిరౌ పవన కుమార ।
@@ -158,15 +169,152 @@ const stotras = [
               దోహా
               పవన తనయ సంకట హరణ - మంగళ మూరతి రూప్ ।
               రామ లఖన సీతా సహిత - హృదయ బసహు సురభూప్ ॥
-              సియావర రామచంద్రకీ జయ । పవనసుత హనుమానకీ జయ । బోలో భాయీ సబ సంతనకీ జయ ।`,
-              audio: `${import.meta.env.BASE_URL}audio/hanumanchalisa.mp3`
+              
+              సియావర రామచంద్రకీ జయ । పవనసుత హనుమానకీ జయ । 
+              బోలో భాయీ సబ సంతనకీ జయ ।`,
+
+    englishTitle: "Hanuman Chalisa",
+    englishContent: `Doha
+
+Shri guru charan saraj raj, Nij manu mukur sudhare |
+Barnau raghubar bimal jasu, Jo dhayak phal chare ||
+Budhihien tanu jaanke, Sumerao pavan-kumar |
+Bal budhi vidhya dehu mohe, Harhu kales bikar ||
+
+Chopai
+
+Jai hanuman gyan gun sagar | 
+Jai kapise tehu lok ujagar ||
+
+Ram dut atulit bal dhama |
+Anjani putra pavan sut nama ||
+
+Mahabir bikram bajragee |
+Kumati nivas sumati ke sangi ||
+
+Kanchan baran biraj subesa |
+Kann kundal kunchit kesa ||
+
+Haat vajar ao dheja biraje |
+Kandhe muj janeu sajee ||
+
+Sankar suvan kesrinandan |
+Tej pratap maha jag bandhan ||
+
+Vidhyavan gune aati chatur |
+Ram kaaj kaibe ko aatur ||
+
+Prabhu charit sunibe ko rasiya |
+Ram lakhan sita maan basiya ||
+
+Susham roop dhari siyahi dhikhava |
+Bikat roop dhari lank jarava ||
+
+Bhim roop dhari asur sahare |
+Ramchandra ke kaaj savare ||
+
+Laye sanjeevan lakhan jiyaye |
+Shriraghuvir harsha ure laye ||
+
+Raghupati kinhe bahut badai |
+Tum mam preye bharat sam bhai ||
+
+Sahart badan tumarhu jas gavey |
+Aas kahi shripati kant lagavey ||
+
+Sankadeek bhramadhi munisa |
+Narad sarad sahit ahisa ||
+
+Jam kuber digpal jaha thi |
+Kavi kovid kahi sake kaha thi ||
+
+Tum upkar sughuv kehina |
+Ram milaye raj pad denha ||
+
+Tumraho mantra vibhekshan mana |
+Lankeshvar bhaye sab jag jaan ||
+
+Jug sahes jojan per bhanu |
+Linyo tahi madhur phal janu ||
+
+Prabhu mudrika meli mukh mahi |
+Jaldhi ladhi gaye acraj nahi ||
+
+Durgam kaaj jagat ke jete |
+Sugam anugrah tumre tete ||
+
+Ram duaare tum rakhvare |
+Hoot na aagya binu pasare ||
+
+Sab sukh lahai tumhre sarna |
+Tum rchak kahu ko daarna ||
+
+Aapan tej samharo aape |
+Teno lok hakte kape ||
+
+Bhut pesach nikat nahi aaveh |
+Mahavir jab naam sunaveh ||
+
+Nase rog hare sab peera |
+Japat nirantar hanumat bal bira ||
+
+Sankat se hanuman chudave |
+Maan kam bachan dayan jo lavey ||
+
+Sab per ram tapasvi raja |
+Tin ke kaaj sakal tum saja ||
+
+Aur manorat jo kayi lave |
+Tasuye amit jeevan phal pavey ||
+
+Charo guj pratap tumarah |
+Hai prasidh jagat ujeyara ||
+
+Sadhu sant ke tum rakhvare |
+Asur nikandan ram dulare ||
+
+Ashat sidhi navnidhi ke data |
+As var deen jaanki mata ||
+
+Ram rasayan tumhre pasa |
+Sada raho raghupati ke dasa ||
+
+Tumreh bhajan ram ko bhavey |
+Janam janam ke dukh bisravey ||
+
+Ant kaal raghubar pur jaie |
+Jaha janam hari bhagat kahaei ||
+
+Aur devta chitna dhareyo |
+Hanumat seye sarav sukh karaei ||
+
+Sankat kate mite sab pera |
+Jo sumere hanumat balbira ||
+
+Jai jai jai hanuman gusai |
+Kripa karo guru dev ke naai ||
+
+Jo sat bar pat kar koi |
+Chutehi bandhi maha sukh hoai ||
+
+Jo yahe pade hanuman chalisa |
+Hoye sidhi sa ke goresa ||
+
+Tulsidas sada hari chera |
+Kijeye nath hridaye maha dera ||
+
+Doha
+Pavantnaye sankat haran, Mangal murti roop |
+Ram lakhan sita sahet, Hridaye basau sur bhup ||`,
+    audio: `${import.meta.env.BASE_URL}audio/hanumanchalisa.mp3`,
   },
 
+  // ==============================================================================================================================================
 
   {
     id: "govinda-namalu",
-    title: "గోవింద నామాలు",
-  content: `గోవిందా హరి గోవిందా |
+    teluguTitle: "గోవింద నామాలు",
+    teluguContent: `గోవిందా హరి గోవిందా |
 గోకులనందన గోవిందా |
 
 శ్రీ శ్రీనివాసా గోవిందా |
@@ -306,13 +454,157 @@ const stotras = [
 
 గోవిందా హరి గోవిందా |
 గోకులనందన గోవిందా |`,
-audio: `${import.meta.env.BASE_URL}audio/govindanamalu.mp3`
-  },
 
-{
+    englishTitle: "Govinda Namalu",
+    englishContent: `Govinda Hari Govinda |
+Gokulanandana Govinda ||
+
+Sri Srinivasa Govinda |
+Sri Venkatesa Govinda |
+Bhaktavatsala Govinda |
+Bhagavatapriya Govinda || 1
+
+Nityanirmala Govinda |
+Neelameghashyama Govinda |
+Puranapurusha Govinda |
+Pundarikaksha Govinda || 2
+
+Nandanandana Govinda |
+Navaneethachora Govinda |
+Pashupalaka Sri Govinda |
+Papavimochana Govinda || 3
+
+Dushtasamhara Govinda |
+Duritanivarana Govinda |
+Shishtaparipalaka Govinda |
+Kashtanivarana Govinda || 4
+
+Vajramakutadhara Govinda |
+Varahamurthi Govinda |
+Gopijanalola Govinda |
+Govardhanoddhara Govinda || 5
+
+Dasharathanandana Govinda |
+Dashamukhamardana Govinda |
+Pakshivahana Govinda |
+Pandavapriya Govinda || 6
+
+Matsya Kurma Govinda |
+Madhusudana Hari Govinda |
+Varaha Narasimha Govinda |
+Vamana Bhrugurama Govinda || 7
+
+Balaramanuja Govinda |
+Bauddhakalkidhara Govinda |
+Venuganapriya Govinda |
+Venkataramana Govinda || 8
+
+Seethanayaka Govinda |
+Shritaparipalaka Govinda |
+Daridrajanaposhaka Govinda |
+Dharmasamsthapaka Govinda || 9
+
+Anatharakshaka Govinda |
+Aapatbandhava Govinda |
+Sharanagathavatsala Govinda |
+Karunasagara Govinda || 10
+
+Kamaladalaksha Govinda |
+Kamitaphalada Govinda |
+Papavinashaka Govinda |
+Pahimurare Govinda || 11
+
+Srimudrankita Govinda |
+Srivatsankita Govinda |
+Dharaneenayaka Govinda |
+Dinakaratheja Govinda || 12
+
+Padmavathipriya Govinda |
+Prasannamurthi Govinda |
+Abhayahastha Govinda |
+Akshayavarada Govinda || 13
+[Matsyavatara]
+
+Shankhuchakradhara Govinda |
+Sharngagadadhara Govinda |
+Virajateerthastha Govinda |
+Virodhimardana Govinda || 14
+
+Salagramadhara Govinda |
+Sahasranama Govinda |
+Lakshmivallabha Govinda |
+Lakshmanagraja Govinda || 15
+
+Kasturitilaka Govinda |
+Kanchanambaradhara Govinda |
+Garudavahana Govinda |
+Gajarajarakshaka Govinda || 16
+
+Vanarasevita Govinda |
+Varadhibandhana Govinda |
+Saptagireesha Govinda |
+Edukondalavada Govinda || 17
+
+Sri Ramakrishna Govinda |
+Raghukulanandana Govinda |
+Pratyakshadeva Govinda |
+Paramadayakara Govinda || 18
+
+Vajrakavachadhara Govinda |
+Vaijayantimala Govinda |
+Vaddikasulavada Govinda |
+Vasudevatanaya Govinda || 19
+
+Bilvapatrarchita Govinda |
+Bhikshukasamstuta Govinda |
+Stripumroopa Govinda |
+Shivakeshavamurthi Govinda || 20
+
+Brahmandaroopa Govinda |
+Bhaktarakshaka Govinda |
+Nityakalyana Govinda |
+Neerajanabha Govinda || 21
+
+Hathiramapriya Govinda |
+Harisarvottama Govinda |
+Janardanamurthi Govinda |
+Jagatsakshiroopa Govinda || 22
+
+Abhishekpriya Govinda |
+Aapannivarana Govinda |
+Ratnakireeta Govinda |
+Ramanujanuta Govinda || 23
+
+Svayamprakasha Govinda |
+Ashritapaksha Govinda |
+Nityashubhaprada Govinda |
+Nikhilalokesha Govinda || 24
+
+Anandaroopa Govinda |
+Adyantarahita Govinda |
+Ihaparadayaka Govinda |
+Ibharajarakshaka Govinda || 25
+
+Paramadayalo Govinda |
+Padmanabha Hari Govinda |
+Tirumalavasa Govinda |
+Tulasivanamala Govinda || 26
+
+Sheshashayine Govinda |
+Sheshadrinilaya Govinda |
+Srinivasa Sri Govinda |
+Sri Venkatesa Govinda || 27
+
+Govinda Hari Govinda |
+Gokulanandana Govinda ||`,
+    audio: `${import.meta.env.BASE_URL}audio/govindanamalu.mp3`,
+  },
+  // ==============================================================================================================================================
+
+  {
     id: "venkateshwara ashtotharam",
-    title: "శ్రీ వేంకటేశ్వర అష్టోత్తర శత నామావళి",
-    content: `ఓం శ్రీ వేంకటేశాయ నమః
+    teluguTitle: "శ్రీ వేంకటేశ్వర అష్టోత్తర శత నామావళి",
+    teluguContent: `ఓం శ్రీ వేంకటేశాయ నమః
 ఓం శ్రీనివాసాయ నమః
 ఓం లక్ష్మీపతయే నమః
 ఓం అనామయాయ నమః
@@ -432,13 +724,136 @@ audio: `${import.meta.env.BASE_URL}audio/govindanamalu.mp3`
 ఓం జగదీశ్వరాయ నమః (108)
 
 ఇతి శ్రీవేంకటేశ్వరాష్టోత్తర శతనామావళిః సంపూర్ణః`,
-audio: `${import.meta.env.BASE_URL}audio/venkateshwaraashtotram.mp3`
-},
 
-{
+    englishTitle: "Sri Venkateswara Ashtottara Shatanamavali",
+    englishContent: `Om Sri Venkateshaya Namah
+Om Srinivasaya Namah
+Om Lakshmipataye Namah
+Om Anamayaya Namah
+Om Amritashaya Namah
+Om Jagadvandyaya Namah
+Om Govindaya Namah
+Om Shashvataya Namah
+Om Prabhave Namah
+Om Sheshadrinilayaya Namah (10)
+
+Om Devaya Namah
+Om Keshavaya Namah
+Om Madhusudanaya Namah
+Om Amritaya Namah
+Om Madhavaya Namah
+Om Krishnaya Namah
+Om Sriharaye Namah
+Om Jnanapanjaraya Namah
+Om Srivatsavakshase Namah
+Om Sarveshaya Namah (20)
+
+Om Gopalaya Namah
+Om Purushottamaya Namah
+Om Gopishwaraya Namah
+Om Parasmai Jyotishe Namah
+Om Vaikunthapataye Namah
+Om Avyayaya Namah
+Om Sudhatanave Namah
+Om Yadavendraya Namah
+Om Nitya Yauvanaroopavate Namah
+Om Chaturvedatmakaya Namah (30)
+
+Om Vishnave Namah
+Om Achyutaya Namah
+Om Padminipriyaya Namah
+Om Dharapataye Namah
+Om Surapataye Namah
+Om Nirmalaya Namah
+Om Devapoojitaya Namah
+Om Chaturbhujaya Namah
+Om Chakradharaya Namah
+Om Tridhamne Namah (40)
+
+Om Trigunashrayaya Namah
+Om Nirvikalpaya Namah
+Om Nishkalankaya Namah
+Om Nirantakaya Namah
+Om Niranjanaya Namah
+Om Virabhasaya Namah
+Om Nityatruptaya Namah
+Om Nirgunaya Namah
+Om Nirupadravaya Namah
+Om Gadadharaya Namah (50)
+
+Om Sharngapanaye Namah
+Om Nandakine Namah
+Om Shankhadharakaya Namah
+Om Anekamurtaye Namah
+Om Avyaktaya Namah
+Om Katihastaya Namah
+Om Varapradaya Namah
+Om Anekatmane Namah
+Om Deenabandhave Namah
+Om Artalokabhayapradaya Namah (60)
+
+Om Akasharajavaradaya Namah
+Om Yogihritpadmamandiraya Namah
+Om Damodaraya Namah
+Om Jagatpalaya Namah
+Om Papaghnaya Namah
+Om Bhaktavatsalaya Namah
+Om Trivikramaya Namah
+Om Shimshumaraya Namah
+Om Jatamakuta Shobhitaya Namah
+Om Shankhamadhyollasanmanjukinkinyadhya Karandakaya Namah (70)
+
+Om Neelamoghashyama Tanave Namah
+Om Bilvapatrarchana Priyaya Namah
+Om Jagadvyapine Namah
+Om Jagatkartre Namah
+Om Jagatsakshine Namah
+Om Jagatpataye Namah
+Om Chintitarthapradaya Namah
+Om Jishnave Namah
+Om Dasharhaya Namah
+Om Dasharoopavate Namah (80)
+
+Om Devaki Nandanaya Namah
+Om Shauraye Namah
+Om Hayagrivaya Namah
+Om Janardanaya Namah
+Om Kanyashravanatarejyaya Namah
+Om Pitambaradharaya Namah
+Om Anaghaya Namah
+Om Vanamaline Namah
+Om Padmanabhaya Namah
+Om Mrugayasakta Manasaya Namah (90)
+
+Om Ashvaroodhaya Namah
+Om Khadgadharine Namah
+Om Dhanarjana Samutsukaya Namah
+Om Ghanasara Lasanmadhya Kasturi Tilakojjvalaya Namah
+Om Sachchidanandaroopaya Namah
+Om Jaganmangala Dayakaya Namah
+Om Yajnarूपaya Namah
+Om Yajnabhoktre Namah
+Om Chinmayaya Namah
+Om Parameshwaraya Namah (100)
+
+Om Paramarthapradayakaya Namah
+Om Shantaya Namah
+Om Srimate Namah
+Om Dordanda Vikramaya Namah
+Om Paratparaya Namah
+Om Parasmai Brahmane Namah
+Om Srivibhave Namah
+Om Jagadeeshwaraya Namah (108)
+
+Iti Sri Venkateshwara Ashtottara Shatanamavali Sampurnam `,
+    audio: `${import.meta.env.BASE_URL}audio/venkateshwaraashtotram.mp3`,
+  },
+  // ==============================================================================================================================================
+
+  {
     id: "Venkateshwara-suprabhatham",
-    title: "శ్రీ వేంకటేశ్వర సుప్రభాతం",
-    content: `కౌసల్యా సుప్రజా రామ పూర్వాసంధ్యా ప్రవర్తతే ।
+    teluguTitle: "శ్రీ వేంకటేశ్వర సుప్రభాతం",
+    teluguContent: `కౌసల్యా సుప్రజా రామ పూర్వాసంధ్యా ప్రవర్తతే ।
 ఉత్తిష్ఠ నరశార్దూల కర్తవ్యం దైవమాహ్నికమ్ ॥ 1 ॥
 
 ఉత్తిష్ఠోత్తిష్ఠ గోవింద ఉత్తిష్ఠ గరుడధ్వజ ।
@@ -578,12 +993,156 @@ audio: `${import.meta.env.BASE_URL}audio/venkateshwaraashtotram.mp3`
 యే మానవాః ప్రతిదినం పఠితుం ప్రవృత్తాః ।
 తేషాం ప్రభాత సమయే స్మృతిరంగభాజాం
 ప్రజ్ఞాం పరార్థ సులభాం పరమాం ప్రసూతే ॥ 29 ॥`,
-audio: `${import.meta.env.BASE_URL}audio/suprabhatam.mp3`
-},
+
+    englishTitle: "Sri Venkateswara Suprabhatam",
+    englishContent: `Kausalya Supraja Rama Poorva Sandhya Pravartate |
+Uttishtha Narashardoola Kartavyam Daivam Aahnikam || 1 ||
+
+Uttishthottishtha Govinda Uttishtha Garudadhwaja |
+Uttishtha Kamalakanta Trailokyam Mangalam Kuru || 2 ||
+
+Matas Samasta Jagatam Madhuka itabhaareh
+Vakshoviharini Manohara Divyamurte |
+Sri Swamini Shritajana Priya Danashile
+Sri Venkatesha Dayite Tava Suprabhatam || 3 ||
+
+Tava Suprabhatam Aravinda Lochane
+Bhavatu Prasanna Mukha Chandramandale |
+Vidhi Shankara Indra Vanitabhir Archite
+Vrushashaila Natha Dayite Dayanidhe || 4 ||
+
+Atryadi Sapta Rushayas Samupasya Sandhyam
+Aakasha Sindhu Kamalani Manoharani |
+Aadaya Padayuga Marchayitum Prapannah
+Sheshadri Shekhara Vibho Tava Suprabhatam || 5 ||
+
+Panchanana Abja Bhava Shanmukha Vasavadyah
+Traivikramaadi Charitam Vibudhah Stuvanti |
+Bhashapati Pathati Vasara Shuddhi Marat
+Sheshadri Shekhara Vibho Tava Suprabhatam || 6 ||
+
+Eeshat Praphulla Sarasiruha Narikela
+Poogadrumaadi Sumanohara Palikanam |
+Aavathi Mandamanilah Sahadivya Gandhaih
+Sheshadri Shekhara Vibho Tava Suprabhatam || 7 ||
+
+Unmeelya Netra Yugam Uttama Panjarasthah
+Patra Vasishtha Kadali Phala Payasani |
+Bhuktva Saleela Matha Keli Shukah Pathanti
+Sheshadri Shekhara Vibho Tava Suprabhatam || 8 ||
+
+Tantri Prakarsha Madhura Svanaya Vipanchya
+Gayaty Ananta Charitam Tava Narado Api |
+Bhasha Samagram Asakrut Kara Chararamyam
+Sheshadri Shekhara Vibho Tava Suprabhatam || 9 ||
+
+Bhrungavali Cha Makaranda Rasanuviddha
+Jhunkara Geeta Ninadaih Saha Sevanaya |
+Niryaty Upanta Sarasī Kamalodarebhyah
+Sheshadri Shekhara Vibho Tava Suprabhatam || 10 ||
+
+Yoshaganena Varadadhni Vimathyamane
+Ghoshalayeshu Dadhimanthana Teevra Ghoshah |
+Roshat Kalim Vidadhate Kakubhasscha Kumbhah
+Sheshadri Shekhara Vibho Tava Suprabhatam || 11 ||
+
+Padmesha Mitra Shatapatra Gatali Vargah
+Hartum Shriyam Kuvalayasya Nijanga Lakshmyah |
+Bheri Ninadamiva Bibhrati Teevra Nadam
+Sheshadri Shekhara Vibho Tava Suprabhatam || 12 ||
+
+Shrimann Abheeshta Varadakhila Loka Bandho
+Sri Srinivasa Jagadeka Dayaika Sindho |
+Sri Devata Gruha Bhujantara Divyamurte
+Sri Venkatachalapate Tava Suprabhatam || 13 ||
+
+Sri Swami Pushkarinika Plava Nirmalangah
+Shreyarthino Hara Virinchi Sanandanadyah |
+Dware Vasanti Vara Vetra Hatottamangah
+Sri Venkatachalapate Tava Suprabhatam || 14 ||
+
+Sri Sheshashaila Garudachala Venkataadri
+Narayanaadri Vrushabhaadri Vrushadri Mukhyam |
+Aakhyam Tvadeeya Vasater Anisham Vadanti
+Sri Venkatachalapate Tava Suprabhatam || 15 ||
+
+Sevaparah Shiva Suresha Krishanudharm
+Rakshombunatha Pavamaana Dhanadhi Nathah |
+Baddhanjali Pravilasannija Sheershadesah
+Sri Venkatachalapate Tava Suprabhatam || 16 ||
+
+Dhateeshu Te Vihagaraja Mrugadhiraja
+Nagadhiraja Gajaraja Hayadhirajah |
+Svasvadhikara Mahimadhikam Arthayante
+Sri Venkatachalapate Tava Suprabhatam || 17 ||
+
+Sooryendu Bhauma Budha Vaakpati Kavya Shauri
+Svarbhanuketu Divishat Parishat Pradhanah |
+Tvaddasa Dasa Charamavadhi Dasa Dasah
+Sri Venkatachalapate Tava Suprabhatam || 18 ||
+
+Tat Pada Dhooli Bharita Sphuritottamangah
+Svargapavarga Nirapeksha Nijantarangah |
+Kalpagama Akalanaya Akulatam Labhante
+Sri Venkatachalapate Tava Suprabhatam || 19 ||
+
+Tvadgopuragra Shikharani Nireekshamanah
+Svargapavarga Padaveem Paramam Shrayantah |
+Martya Manushya Bhuvane Matim Ashrayante
+Sri Venkatachalapate Tava Suprabhatam || 20 ||
+
+Sri Bhoominayaka Dayadi Gunamrutabdhe
+Devadideva Jagadeka Sharanyamurte |
+Shrimann Ananta Garudadibhir Architanghre
+Sri Venkatachalapate Tava Suprabhatam || 21 ||
+
+Sri Padmanabha Purushottama Vasudeva
+Vaikuntha Madhava Janardana Chakrapane |
+Sri Vatsa Chihna Sharanagata Parijata
+Sri Venkatachalapate Tava Suprabhatam || 22 ||
+
+Kandarpa Darpa Hara Sundara Divyamurte
+Kanta Kuchamburuha Kutmala Lola Drushte |
+Kalyana Nirmala Gunakara Divya Keerte
+Sri Venkatachalapate Tava Suprabhatam || 23 ||
+
+Meenakrite Kamatha Kola Nrusimha Varnin
+Swamin Parashvatha Tapodhana Ramachandra |
+Sheshamsa Rama Yadunandana Kalkiroopa
+Sri Venkatachalapate Tava Suprabhatam || 24 ||
+
+Ela Lavanga Ghana Sara Sugandhi Teertham
+Divyam Viyat Sariti Hema Ghateshu Poornam |
+Dhrutvadya Vaidika Shikhamanayah Prahrushtah
+Tishthanti Venkata Pate Tava Suprabhatam || 25 ||
+
+Bhasvanudeti Vikachani Saroruhaani
+Sampoorayanti Ninadaih Kakubho Vihangah |
+Sri Vaishnavah Satata Marthita Mangalaaste
+Dhamashrayanti Tava Venkata Suprabhatam || 26 ||
+
+Brahmadayas Suravaras Samaharshayas Te
+Santass Sanandana Mukhas Tvatha Yogivaryah |
+Dhamantike Tava Hi Mangalavastu Hastah
+Sri Venkatachalapate Tava Suprabhatam || 27 ||
+
+Lakshminivasa Niravadya Gunaika Sindho
+Samsara Sagara Samuttaranaika Seto |
+Vedanta Vedya Nijavaibhava Bhakta Bhogya
+Sri Venkatachalapate Tava Suprabhatam || 28 ||
+
+Ittham Vrushachala Pater Iha Suprabhatam
+Ye Manavah Pratidinam Pathitum Pravrittah |
+Tesham Prabhata Samaye Smrutirangabhajam
+Prajnam Parartha Sulabham Paramam Prasoote || 29 ||`,
+    audio: `${import.meta.env.BASE_URL}audio/suprabhatam.mp3`,
+  },
+  // ==============================================================================================================================================
+
   {
     id: "nama-ramayanam",
-    title: "నామరామాయణం",
-    content: `రామ రామ జయ రాజా రామ |
+    teluguTitle: "నామరామాయణం",
+    teluguContent: `రామ రామ జయ రాజా రామ |
 రామ రామ జయ సీతా రామ |
 
 బాలకాండం-
@@ -722,13 +1281,161 @@ audio: `${import.meta.env.BASE_URL}audio/suprabhatam.mp3`
 పతితపావన సీతా రామ |
 
 ఇతి నామ రామాయణమ్ |`,
-audio: `${import.meta.env.BASE_URL}audio/namaramayana.mp3`
+
+    englishTitle: "Nama Ramayanam",
+    englishContent: `Rama Rama Jaya Raja Rama |
+Rama Rama Jaya Sita Rama ||
+
+Bala Kandam –
+
+Shuddha Brahma Paratpara Rama |
+Kalatmaka Parameshwara Rama |
+Sheshatalpa Sukhanidrita Rama |
+Brahmadyamara Prarthita Rama |
+Chandakirana Kula Mandana Rama |
+Shrimad Dasharatha Nandana Rama |
+Kausalya Sukha Vardhana Rama |
+Vishwamitra Priya Dhana Rama |
+Ghora Tataka Ghataka Rama |
+Marichadi Nipataka Rama |
+Kaushika Makha Samrakshaka Rama |
+Shrimad Ahalyoddharaka Rama |
+Gautama Muni Sampoojita Rama |
+Sura Munivara Gana Samstuta Rama |
+Navika Dhavita Mrudu Pada Rama |
+Mithilapura Jana Mohaka Rama |
+Videha Manasa Ranjaka Rama |
+Tryambaka Karmuka Bhanjaka Rama |
+Sitarpita Vara Malika Rama |
+Kruta Vaivahika Kautuka Rama |
+Bhargava Darpa Vinashaka Rama |
+Shrimad Ayodhya Palaka Rama ||
+
+Ayodhya Kandam –
+
+Aganita Guna Gana Bhooshita Rama |
+Avani Tanaya Kamita Rama |
+Raka Chandra Samanana Rama |
+Pitru Vakya Ashrita Kanana Rama |
+Priya Guha Vinivedita Pada Rama |
+Tat Kshalita Nija Mrudu Pada Rama |
+Bharadwaja Mukhanandaka Rama |
+Chitrakootadri Niketana Rama |
+Dasharatha Santata Chintita Rama |
+Kaikeyi Tanayarthita Rama |
+Virachita Nija Pitru Karmaka Rama |
+Bharat Arpita Nija Paduka Rama ||
+
+Aranya Kandam –
+
+Dandaka Vana Jana Pavana Rama |
+Dushta Viradha Vinashana Rama |
+Sharabhanga Sutikshnarchita Rama |
+Agastya Anugraha Vardhita Rama |
+Grudhradhipa Samsevita Rama |
+Panchavati Tata Susthita Rama |
+Shurpanakha Arti Vidhayaka Rama |
+Khara Dushana Mukha Soodaka Rama |
+Sita Priya Harin Anuga Rama |
+Maricha Arti Krud Ashuga Rama |
+Vinashita Sita Anveshaka Rama |
+Grudhradhipa Gati Dayaka Rama |
+Shabari Datta Phalashana Rama |
+Kabandha Bahu Chedana Rama ||
+
+Kishkindha Kandam –
+
+Hanumat Sevita Nija Pada Rama |
+Nata Sugriva Abheeshta Da Rama |
+Garvita Vali Samharaka Rama |
+Vanara Doota Preshaka Rama |
+Hitakara Lakshmana Samyuta Rama ||
+
+Sundara Kandam –
+
+Kapivara Santata Samsmruta Rama |
+Tadgati Vighna Dhvamsaka Rama |
+Sita Pranadharaka Rama |
+Dushta Dashanana Dooshita Rama |
+Shishta Hanumad Bhooshita Rama |
+Sita Veditaka Kakavana Rama |
+Kruta Choodamani Darshana Rama |
+Kapivara Vachana Ashvasita Rama ||
+
+Yuddha Kandam –
+
+Ravana Nidhana Prasthita Rama |
+Vanara Sainya Samavruta Rama |
+Shoshita Sarideesha Arthita Rama |
+Vibhishana Abhaya Dayaka Rama |
+Parvata Setu Nibandhaka Rama |
+Kumbhakarna Shira Chedaka Rama |
+Rakshasa Sangha Vimardaka Rama |
+Ahimahi Ravana Charana Rama |
+Samhruta Dashamukha Ravana Rama |
+Vidhi Bhava Mukha Sura Samstuta Rama |
+Khasthita Dasharatha Veekshita Rama |
+Sita Darshana Modita Rama |
+Abhishikta Vibhishana Nata Rama |
+Pushpaka Yana Arohana Rama |
+Bharadwaja Abhinisevana Rama |
+Bharata Prana Priyakara Rama |
+Saketa Puri Bhooshana Rama |
+Sakala Sveeya Samanata Rama |
+Ratna Lasat Peetha Sthita Rama |
+Pattabhisheka Alankruta Rama |
+Parthiva Kula Sammanita Rama |
+Vibhishana Arpita Rangaka Rama |
+Keesha Kula Anugrahakara Rama |
+Sakala Jeeva Samrakshaka Rama |
+Samasta Lokadharaka Rama ||
+
+Uttara Kandam –
+
+Agata Muni Gana Samstuta Rama |
+Vishruta Dashakanthodbhava Rama |
+Sita Alingana Nirvruta Rama |
+Neeti Surakshita Janapada Rama |
+Vipina Tyajita Janakaja Rama |
+Karita Lavanasura Vadha Rama |
+Svargata Shambuka Samstuta Rama |
+Svatanaya Kushalava Nandita Rama |
+Ashwamedha Kratu Deekshita Rama |
+Kala Avedita Surapada Rama |
+Ayodhya Ka Jana Muktida Rama |
+Vidhi Mukha Vibudhanandaka Rama |
+Tejomaya Nija Roopaka Rama |
+Samsruti Bandha Vimochaka Rama |
+Dharma Sthapana Tatpara Rama |
+Bhakti Parayana Muktida Rama |
+Sarva Charachara Palaka Rama |
+Sarva Bhavamaya Varaka Rama |
+Vaikunthalaya Samsthita Rama |
+Nityananda Pada Sthita Rama ||
+
+Rama Rama Jaya Raja Rama |
+Rama Rama Jaya Sita Rama ||
+
+Mangalam –
+
+Bhaya Hara Mangala Dasharatha Rama |
+Jaya Jaya Mangala Sita Rama |
+Mangala Kara Jaya Mangala Rama |
+Sangata Shubha Vibhavodaya Rama |
+Anandamruta Varshaka Rama |
+Ashrita Vatsala Jaya Jaya Rama |
+Raghupati Raghava Raja Rama |
+Patita Pavana Sita Rama ||
+
+Iti Nama Ramayanam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/namaramayana.mp3`,
   },
+// ============================================================================================================================================== 
 
   {
     id: "shiva-ashtakam",
-    title: "శివాష్టకం",
-    content: `ప్రభుం ప్రాణనాథం విభుం విశ్వనాథం జగన్నాథ నాథం సదానంద భాజామ్ ।
+    teluguTitle: "శివాష్టకం",
+    teluguContent: `ప్రభుం ప్రాణనాథం విభుం విశ్వనాథం జగన్నాథ నాథం సదానంద భాజామ్ ।
 భవద్భవ్య భూతేశ్వరం భూతనాథం, శివం శంకరం శంభు మీశానమీడే ॥ 1 ॥
 
 గళే రుండమాలం తనౌ సర్పజాలం మహాకాల కాలం గణేశాది పాలమ్ ।
@@ -754,12 +1461,61 @@ audio: `${import.meta.env.BASE_URL}audio/namaramayana.mp3`
 
 స్వయం యః ప్రభాతే నరశ్శూల పాణే పఠేత్ స్తోత్రరత్నం త్విహప్రాప్యరత్నమ్ ।
 సుపుత్రం సుధాన్యం సుమిత్రం కళత్రం విచిత్రైస్సమారాధ్య మోక్షం ప్రయాతి ॥`,
-audio: `${import.meta.env.BASE_URL}audio/shivaashtakam.mp3`
+
+    englishTitle: "Shiva Ashtakam",
+    englishContent: `Prabhum Prananatham Vibhum Vishwanatham
+Jagannatha Natham Sadananda Bhajam |
+Bhavadbhavya Bhooteswaram Bhootanatham
+Shivam Shankaram Shambhu Meeshanameede || 1 ||
+
+Gale Rundamalam Tanau Sarpajalam
+Mahakala Kalam Ganeshadi Palam |
+Jata Joota Gangottarangair Vishalam
+Shivam Shankaram Shambhu Meeshanameede || 2 ||
+
+Mudamakaram Mandanam Mandayantam
+Maha Mandalam Bhasma Bhooshadharam Tam |
+Anadim Hyaparam Maha Mohamaram
+Shivam Shankaram Shambhu Meeshanameede || 3 ||
+
+Vatadho Nivasam Mahattattahasam
+Mahapapa Nasham Sada Suprakasham |
+Girisham Ganesh am Suresham Mahesham
+Shivam Shankaram Shambhu Meeshanameede || 4 ||
+
+Girindratmaja Sangrihitardhadeham
+Girau Samsthitam Sarvada Apanna Geham |
+Parabrahma Brahmadibhir Vandyamanam
+Shivam Shankaram Shambhu Meeshanameede || 5 ||
+
+Kapal am Trishoolam Karabhyam Dadhanam
+Padambhoja Namraya Kamam Dadanam |
+Baleevardhayaanam Suranam Pradhanam
+Shivam Shankaram Shambhu Meeshanameede || 6 ||
+
+Sharachchandra Gatram Ganananda Patram
+Trinetram Pavitram Dhaneshasya Mitram |
+Aparna Kalatram Sada Sachcharitram
+Shivam Shankaram Shambhu Meeshanameede || 7 ||
+
+Haram Sarpaharam Chita Bhooviharam
+Bhavam Vedasaram Sada Nirvikaram |
+Shmashane Vasantam Manojam Dahantam
+Shivam Shankaram Shambhu Meeshanameede || 8 ||
+
+Swayam Yah Prabhate Narash Shoolapane
+Pathet Stotraratnam Tv iha Prapya Ratnam |
+Suputram Sudhanyam Sumitram Kalatram
+Vichitraih Samaradhya Moksham Prayati ||`,
+
+    audio: `${import.meta.env.BASE_URL}audio/shivaashtakam.mp3`,
   },
+// ============================================================================================================================================== 
+
   {
     id: "Kalabhairavastakam",
-    title: "కాలభైరవాష్టకం",
-    content: `దేవరాజ-సేవ్యమాన-పావనాంఘ్రి-పంకజం
+    teluguTitle: "కాలభైరవాష్టకం",
+    teluguContent: `దేవరాజ-సేవ్యమాన-పావనాంఘ్రి-పంకజం
 వ్యాళయజ్ఞ-సూత్రమిందు-శేఖరం కృపాకరమ్ ।
 నారదాది-యోగిబృంద-వందితం దిగంబరం
 కాశికాపురాధినాథ కాలభైరవం భజే ॥ 1 ॥
@@ -808,13 +1564,65 @@ audio: `${import.meta.env.BASE_URL}audio/shivaashtakam.mp3`
 శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య
 శ్రీమచ్ఛంకరభగవతః కృతౌ
 శ్రీ కాలభైరవాష్టకం సంపూర్ణమ్ ।`,
-audio: `${import.meta.env.BASE_URL}audio/kalabhairavastakam.mp3`
-},
 
-{
+    englishTitle: "Kala Bhairava Ashtakam",
+    englishContent: `Devaraja Sevyamana Pavana Anghri Pankajam
+Vyala Yajna Sootram Indu Shekharam Krupakaram |
+Naradadi Yogibrunda Vanditam Digambaram
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 1 ||
+
+Bhanu Koti Bhaswaram Bhavabdhi Tarakam Param
+Neelakantham Meepsitartha Dayakam Trilochanam |
+Kalakalam Ambujaksham Aksha Shoolam Aksharam
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 2 ||
+
+Shoola Tanka Pasha Danda Panim Adi Karanam
+Shyama Kayam Adi Devam Aksharam Niramayam |
+Bheema Vikramam Prabhum Vichitra Tandava Priyam
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 3 ||
+
+Bhukti Mukti Dayakam Prashasta Charu Vigraham
+Bhakta Vatsalam Sthiram Samasta Loka Vigraham |
+Nikvanan Manojna Hema Kinkini Lasat Katim
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 4 ||
+
+Dharma Setu Palakam Tv Adharma Marga Nashakam
+Karma Pasha Mochakam Susharma Dayakam Vibhum |
+Swarna Varna Kesha Pasha Shobhita Anga Mandalam
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 5 ||
+
+Ratna Paduka Prabha Abhirama Pada Yugmakam
+Nityam Adviteeyam Ishta Daivatam Niranjanam |
+Mrityu Darpa Nashanam Karala Damshtra Mokshadam
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 6 ||
+
+Attahasa Bhinna Padmaja Anda Kosha Santatim
+Drushti Pata Nashta Papa Jalam Ugra Shasanam |
+Ashta Siddhi Dayakam Kapala Malika Dharam
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 7 ||
+
+Bhoota Sangha Nayakam Vishala Keerti Dayakam
+Kashivasi Loka Punya Papa Shodhakam Vibhum |
+Neeti Marga Kov idam Puranam Jagatpatim
+Kashikapura Adhinatha Kala Bhairavam Bhaje || 8 ||
+
+Kala Bhairavashtakam Pathanti Ye Manoharam
+Jnana Mukti Sadhanam Vichitra Punya Vardhanam |
+Shoka Moha Lobha Dainya Kopa Tapa Nashanam
+Te Prayanti Kala Bhairavanghri Sannidhim Dhruvam ||
+
+Iti Srimat Paramahamsa Parivrajakacharyasya
+Sri Govinda Bhagavat Poojya Pada Shishyasya
+Srimach Shankara Bhagavatah Kritau
+Sri Kala Bhairavashtakam Sampurnam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/kalabhairavastakam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "shiva-thandavam",
-    title: "శివ తాండవ స్తోత్రం",
-    content: `జటాటవీగలజ్జలప్రవాహపావితస్థలే
+    teluguTitle: "శివ తాండవ స్తోత్రం",
+    teluguContent: `జటాటవీగలజ్జలప్రవాహపావితస్థలే
 గలేవలంబ్య లంబితాం భుజంగతుంగమాలికామ్ ।
 డమడ్డమడ్డమడ్డమన్నినాదవడ్డమర్వయం
 చకార చండతాండవం తనోతు నః శివః శివమ్ ॥ 1 ॥
@@ -888,13 +1696,90 @@ audio: `${import.meta.env.BASE_URL}audio/kalabhairavastakam.mp3`
 శంభుపూజనపరం పఠతి ప్రదోషే ।
 తస్య స్థిరాం రథగజేంద్రతురంగయుక్తాం
 లక్ష్మీం సదైవ సుముఖీం ప్రదదాతి శంభుః ॥ 15 ॥`,
-audio: `${import.meta.env.BASE_URL}audio/shivathandavam.mp3`
-},
+
+    englishTitle: "Shiva Tandava Stotram",
+    englishContent: `Jatatavee Galajjala Pravaha Pavita Sthale
+Galevalambya Lambitam Bhujanga Tunga Malikam |
+Damad Damad Damad Dama Ninada Vadda Marvayam
+Chakara Chanda Tandavam Tanotu Nah Shivah Shivam || 1 ||
+
+Jata Kataha Sambhrama Bhramannilimpanirjhari
+Vilola Veechi Vallari Virajamana Moordhani |
+Dhagad Dhagad Dhagajjvala Lalata Patta Pavake
+Kishora Chandra Shekhare Ratih Pratikshanam Mama || 2 ||
+
+Dharadharendra Nandini Vilasa Bandhu Bandhura
+Sphurad Diganta Santati Pramodamana Manase |
+Krupa Kataksha Dhorani Niruddha Durdharapadi
+Kwachid Digambare Mano Vinodametu Vastuni || 3 ||
+
+Jata Bhujanga Pingala Sphurat Phana Mani Prabha
+Kadamba Kunkuma Drava Pralipta Digvadhu Mukhe |
+Madandha Sindhura Sphurat Tvag Uttariya Medure
+Mano Vinodam Adbhutam Bibhartu Bhoota Bhartari || 4 ||
+
+Sahasra Lochana Prabhrutya Shesha Lekha Shekhara
+Prasoona Dhooli Dhorani Vidhoosaranghri Peethabhooh |
+Bhujanga Raja Malaya Nibaddha Jata Jootakah
+Shriyai Chiraya Jayatam Chakora Bandhu Shekharah || 5 ||
+
+Lalata Chatvara Jvalad Dhananjaya Sphulingabha
+Nipeeta Pancha Sayakam Naman Nilimpa Nayakam |
+Sudha Mayookha Lekhaya Virajamana Shekharam
+Maha Kapali Sampade Shiro Jatalam Astu Nah || 6 ||
+
+Karala Phala Pattika Dhagad Dhagad Dhagajjvala
+Dhananjaya Ahuteekruta Prachanda Pancha Sayake |
+Dharadharendra Nandini Kuchagra Chitra Patraka
+Prakalpanaika Shilpini Trilochane Matir Mama || 7 ||
+
+Naveena Megha Mandali Niruddha Durdhara Sphurat
+Kuhu Nishithinee Tamah Prabandha Bandhu Kandharah |
+Nilimpa Nirjhari Dharas Tanotu Krutti Sindhurah
+Kalanidhana Bandhurah Shriyam Jagad Dhurandharah || 8 ||
+
+Praphulla Neela Pankaja Prapancha Kalima Prabha
+Vilambi Kantha Kandali Ruchi Prabaddha Kandharam |
+Smarachchidam Purachchidam Bhavachchidam Makhachchidam
+Gajachchidandhakachchidam Tamantakachchidam Bhaje || 9 ||
+
+Agarva Sarva Mangala Kala Kadamba Manjari
+Rasa Pravaha Madhuri Vijrumbhana Madhuvratam |
+Smarantakam Purantakam Bhavantakam Makhantakam
+Gajantakandhakantakam Tamantakantakam Bhaje || 10 ||
+
+Jayatvadabhra Vibhrama Bhramad Bhujanga Mashvasa
+Dvinirgamat Krama Sphurat Karala Phala Havyavat |
+Dhimid Dhimid Dhimi Dhvanan Mridanga Tunga Mangala
+Dhvanikrama Pravartita Prachanda Tandavah Shivah || 11 ||
+
+Drushad Vichitra Talpayor Bhujanga Mauktika Srajor
+Garishtha Ratna Loshthayoh Suhrud Vipaksha Pakshayoh |
+Trunaaravinda Chakshushoh Praja Mahee Mahendrayoh
+Samam Pravartayan Manah Kada Sadashivam Bhaje || 12 ||
+
+Kada Nilimpa Nirjhari Nikunja Kotare Vasan
+Vimukta Durmatih Sada Shirahstham Anjalim Vahan |
+Vimukta Lola Lochano Lalataphala Lagnakah
+Shiveti Mantram Uchcharan Sada Sukhee Bhavamyaham || 13 ||
+
+Imam Hi Nityam Evamuktam Uttamottamam Stavam
+Pathan Smaran Bruvan Naro Vishuddhim Eti Santatam |
+Hare Gurau Subhaktim Ashu Yati Nanyatha Gatim
+Vimohanam Hi Dehinam Sushankarasya Chintanam || 14 ||
+
+Poojaavasana Samaye Dashavaktra Geetam Yah
+Shambhu Poojana Param Patthati Pradoshe |
+Tasya Sthiram Ratha Gajendra Turanga Yuktam
+Lakshmeem Sadaiva Sumukheem Pradadati Shambhuh || 15 ||`,
+    audio: `${import.meta.env.BASE_URL}audio/shivathandavam.mp3`,
+  },
+// ============================================================================================================================================== 
 
   {
     id: "lingastakam",
-    title: "లింగాష్టకం",
-    content: `బ్రహ్మమురారి సురార్చిత లింగం
+    teluguTitle: "లింగాష్టకం",
+    teluguContent: `బ్రహ్మమురారి సురార్చిత లింగం
 నిర్మలభాసిత శోభిత లింగమ్ ।
 జన్మజ దుఃఖ వినాశక లింగం [వినాశన]
 తత్ప్రణమామి సదాశివ లింగమ్ ॥ 1 ॥
@@ -936,13 +1821,58 @@ audio: `${import.meta.env.BASE_URL}audio/shivathandavam.mp3`
 
 లింగాష్టకమిదం పుణ్యం యః పఠేశ్శివ సన్నిధౌ ।
 శివలోకమవాప్నోతి శివేన సహ మోదతే ॥`,
-audio: `${import.meta.env.BASE_URL}audio/lingastakam.mp3`
-  },
 
-{
+    englishTitle: "Lingashtakam",
+    englishContent: `Brahma Murari Surarchita Lingam
+Nirmala Bhasita Shobhita Lingam |
+Janmaja Dukha Vinashaka Lingam
+Tat Pranamami Sadashiva Lingam || 1 ||
+
+Deva Muni Pravara Archita Lingam
+Kama Dahana Karunakara Lingam |
+Ravana Darpa Vinashana Lingam
+Tat Pranamami Sadashiva Lingam || 2 ||
+
+Sarva Sugandha Sulepita Lingam
+Buddhi Vivardhana Karana Lingam |
+Siddha Surasura Vandita Lingam
+Tat Pranamami Sadashiva Lingam || 3 ||
+
+Kanaka Mahamani Bhushita Lingam
+Phanipati Veshtita Shobhita Lingam |
+Daksha Suyajna Vinashana Lingam
+Tat Pranamami Sadashiva Lingam || 4 ||
+
+Kunkuma Chandana Lepita Lingam
+Pankaja Hara Sushobhita Lingam |
+Sanchita Papa Vinashana Lingam
+Tat Pranamami Sadashiva Lingam || 5 ||
+
+Devaganarchita Sevita Lingam
+Bhavair Bhaktibhireva Cha Lingam |
+Dinakara Koti Prabhakara Lingam
+Tat Pranamami Sadashiva Lingam || 6 ||
+
+Ashtadalopari Veshtita Lingam
+Sarva Samudbhava Karana Lingam |
+Ashta Daridra Vinashana Lingam
+Tat Pranamami Sadashiva Lingam || 7 ||
+
+Suraguru Suravara Pujita Lingam
+Suravana Pushpa Sada Archita Lingam |
+Paratparam Paramatmaka Lingam
+Tat Pranamami Sadashiva Lingam || 8 ||
+
+Lingashtakam Idam Punyam Yah Pathet Shiva Sannidhau |
+Shivalokam Avapnoti Shivena Saha Modate ||`,
+    audio: `${import.meta.env.BASE_URL}audio/lingastakam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "Rudrastakam",
-    title: "రుద్రాష్టకం",
-    content: `నమామీశమీశాన నిర్వాణరూపం
+    teluguTitle: "రుద్రాష్టకం",
+    teluguContent: `నమామీశమీశాన నిర్వాణరూపం
 విభుం వ్యాపకం బ్రహ్మవేద-స్వరూపమ్ ।
 నిజం నిర్గుణం నిర్వికల్పం నిరీహం
 చిదాకాశ-మాకాశవాసం భజేఽహమ్ ॥ 1 ॥
@@ -987,13 +1917,63 @@ audio: `${import.meta.env.BASE_URL}audio/lingastakam.mp3`
 
 ॥ ఇతి శ్రీరామచరితమానసే ఉత్తరకాండే శ్రీగోస్వామి తులసీదాసకృతం
 శ్రీరుద్రాష్టకం సంపూర్ణమ్ ॥`,
-audio: `${import.meta.env.BASE_URL}audio/rudrastakam.mp3`
-},
 
-{
+    englishTitle: "Rudrashtakam",
+
+    englishContent: `Namamisham Ishana Nirvana Roopam
+Vibhum Vyapakam Brahma Veda Swaroopam |
+Nijam Nirgunam Nirvikalpam Nireeham
+Chidakasha Makashavasam Bhajeham || 1 ||
+
+Nirakaram Omkara Moolam Tureeyam
+Gira Jnana Go Teetam Isham Girisham |
+Karalam Mahakala Kalam Krupalam
+Gunagara Samsara Param Natoham || 2 ||
+
+Tusharadri Sankasha Gauram Gabheeram
+Mano Bhoota Koti Prabhaasi Shareeram |
+Sphuran Mauli Kallolini Charu Ganga
+Lasad Bhala Balendu Kanthe Bhujangam || 3 ||
+
+Chalat Kundalam Shubhra Netram Vishalam
+Prasannananam Neelakantham Dayalum |
+Mrigadheesha Charmambaram Mundamalam
+Priyam Shankaram Sarvanatham Bhajami || 4 ||
+
+Prachandam Prakrushtam Pragalbham Paresham
+Akhandam Bhaje Bhanu Koti Prakasham |
+Trayee Shoola Nirmoolanam Shoolapanim
+Bhajeham Bhavaneepatim Bhavagamyam || 5 ||
+
+Kalatheeta Kalyana Kalpanta Karee
+Sada Sajjanananda Data Purari |
+Chidananda Sandoha Mohapahari
+Praseeda Praseeda Prabho Manmathari || 6 ||
+
+Na Yavad Uma Natha Padaravindam
+Bhajanteeha Loke Pare Va Naranam |
+Na Tavat Sukham Shanti Santapa Nasham
+Praseeda Prabho Sarva Bhootadhivasam || 7 ||
+
+Na Janami Yogam Japam Naiva Poojam
+Natoham Sada Sarvada Deva Tubhyam |
+Jara Janma Dukhaugha Tatapyamanam
+Prabho Pahi Shapannamameesha Shambho || 8 ||
+
+Rudrashtakam Idam Proktam Viprena Hara Tushtaye |
+Ye Pathanti Nara Bhaktya Tesham Shambhuh Praseedati || 9 ||
+
+Iti Sri Ramacharitamanase Uttarakande
+Sri Goswami Tulsidasakrutam
+Sri Rudrashtakam Sampurnam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/rudrastakam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "Bilvastakam",
-    title: "బిల్వాష్టకం",
-    content: `త్రిదళం త్రిగుణాకారం త్రినేత్రం చ త్రియాయుధమ్ ।
+    teluguTitle: "బిల్వాష్టకం",
+    teluguContent: `త్రిదళం త్రిగుణాకారం త్రినేత్రం చ త్రియాయుధమ్ ।
 త్రిజన్మ పాపసంహారం ఏకబిల్వం శివార్పణమ్ ॥
 
 త్రిశాఖైః బిల్వపత్రైశ్చ అచ్ఛిద్రైః కోమలైః శుభైః ।
@@ -1064,14 +2044,89 @@ audio: `${import.meta.env.BASE_URL}audio/rudrastakam.mp3`
 ముచ్యతే సర్వపాపేభ్యో ఏకబిల్వం శివార్పితమ్ ॥ 8 ॥
 
 ఇతి శ్రీ బిల్వాష్టకమ్ ॥`,
-audio: `${import.meta.env.BASE_URL}audio/bilvastakam.mp3`
-},
 
+    englishTitle: "Bilvashtakam",
 
-{
+    englishContent: `Tridalam Trigunakaram Trinetram Cha Triyayudham |
+Trijanma Papa Samharam Eka Bilvam Shivarpanam ||
+
+Trishakhaih Bilvapatraishcha Achchidraih Komalaih Shubhaih |
+Tava Poojam Karishyami Eka Bilvam Shivarpanam ||
+
+Koti Kanya Maha Danam Tila Parvata Kotayah |
+Kanchanam Shaila Danena Eka Bilvam Shivarpanam ||
+
+Kshetra Nivasam Cha Kalabhairava Darshanam |
+Prayage Madhavam Drushtva Eka Bilvam Shivarpanam ||
+
+Induvare Vratam Sthitva Niraharo Maheshwara |
+Naktam Hoshyami Devesha Eka Bilvam Shivarpanam ||
+
+Ramalinga Pratishtha Cha Vaivahika Krutam Tatha |
+Tatakani Cha Sandhanam Eka Bilvam Shivarpanam ||
+
+Akhanda Bilvapatram Cha Ayutam Shiva Poojanam |
+Krutam Nama Sahasrena Eka Bilvam Shivarpanam ||
+
+Umaya Saha Devesha Nandi Vahanameva Cha |
+Bhasma Lepana Sarvangam Eka Bilvam Shivarpanam ||
+
+Salagrameshu Vipranam Tatakam Dasha Koopayoh |
+Yajna Koti Sahasrasya Eka Bilvam Shivarpanam ||
+
+Danti Koti Sahasreshu Ashwamedha Shatakratau |
+Koti Kanya Maha Danam Eka Bilvam Shivarpanam ||
+
+Bilvanam Darshanam Punyam Sparshanam Papa Nashanam |
+Aghora Papa Samharam Eka Bilvam Shivarpanam ||
+
+Sahasra Veda Patheshu Brahma Stapana Muchyate |
+Aneka Vrata Koteenam Eka Bilvam Shivarpanam ||
+
+Anna Dana Sahasreshu Sahasropanayanam Tatha |
+Aneka Janma Papani Eka Bilvam Shivarpanam ||
+
+Bilvashtakam Idam Punyam Yah Pathet Shiva Sannidhau |
+Shivalokam Avapnoti Eka Bilvam Shivarpanam ||
+
+----------------
+
+Vikalpa Sankalpana
+
+Tridalam Trigunakaram Trinetram Cha Triyayudham |
+Trijanma Papa Samharam Eka Bilvam Shivarpitam || 1 ||
+
+Trishakhaih Bilvapatraishcha Achchidraih Komalaih Shubhaih |
+Tava Poojam Karishyami Eka Bilvam Shivarpitam || 2 ||
+
+Darshanam Bilva Vrukshasya Sparshanam Papa Nashanam |
+Aghora Papa Samharam Eka Bilvam Shivarpitam || 3 ||
+
+Salagrameshu Vipreshu Tatake Vana Koopayoh |
+Yajna Koti Sahasranam Eka Bilvam Shivarpitam || 4 ||
+
+Danti Koti Sahasreshu Ashwamedha Shatani Cha |
+Koti Kanya Pradanena Eka Bilvam Shivarpitam || 5 ||
+
+Ekam Cha Bilvapatraishcha Koti Yajna Phalam Labhet |
+Mahadevaishcha Poojaartham Eka Bilvam Shivarpitam || 6 ||
+
+Kashi Kshetre Nivasam Cha Kalabhairava Darshanam |
+Gaya Prayaga Me Drushtva Eka Bilvam Shivarpitam || 7 ||
+
+Umaya Saha Devesham Vahanam Nandi Shankaram |
+Muchyate Sarva Papebhyo Eka Bilvam Shivarpitam || 8 ||
+
+Iti Sri Bilvashtakam ||`,
+
+    audio: `${import.meta.env.BASE_URL}audio/bilvastakam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "durgastakam",
-    title: "శ్రీ దుర్గాష్టకం",
-    content: `కాత్యాయని మహామాయే ఖడ్గబాణధనుర్ధరే |
+    teluguTitle: "శ్రీ దుర్గాష్టకం",
+    teluguContent: `కాత్యాయని మహామాయే ఖడ్గబాణధనుర్ధరే |
 ఖడ్గధారిణి చండి శ్రీ దుర్గాదేవి నమోఽస్తు తే || ౧ ||
 
 వసుదేవసుతే కాళి వాసుదేవసహోదరి |
@@ -1099,14 +2154,45 @@ audio: `${import.meta.env.BASE_URL}audio/bilvastakam.mp3`
 సర్వకామమవాప్నోతి దుర్గాలోకం స గచ్ఛతి || ౯ ||
 
 ఇతి శ్రీ దుర్గాష్టకమ్ |`,
-audio: `${import.meta.env.BASE_URL}audio/durgastakam.mp3`
-},
 
+    englishTitle: "Sri Durgashtakam",
 
-{
+    englishContent: `Katyayani Mahamaye Khadga Bana Dhanurdhare |
+Khadga Dharini Chandi Sri Durga Devi Namo'stu Te || 1 ||
+
+Vasudeva Sute Kali Vasudeva Sahodari |
+Vasundhara Shriye Nande Durga Devi Namo'stu Te || 2 ||
+
+Yoganidre Mahanidre Yogamaye Maheshwari |
+Yoga Siddhi Kare Shuddhe Durga Devi Namo'stu Te || 3 ||
+
+Shankha Chakra Gada Pane Sharngadyayudha Bahave |
+Pitambara Dhare Dhanye Durga Devi Namo'stu Te || 4 ||
+
+Rig Yajuh Sama Atharvanash Chatur Samanta Lokini |
+Brahma Swaroopini Brahmi Durga Devi Namo'stu Te || 5 ||
+
+Vrishneenaam Kula Sambhoote Vishnu Natha Sahodari |
+Vrishni Roopa Dhare Dhanye Durga Devi Namo'stu Te || 6 ||
+
+Sarvajne Sarvage Sharve Sarveshe Sarva Sakshini |
+Sarvamruta Jatabhare Durga Devi Namo'stu Te || 7 ||
+
+Ashta Bahu Mahasattve Ashtami Navami Priye |
+Attahasa Priye Bhadre Durga Devi Namo'stu Te || 8 ||
+
+Durgashtakam Idam Punyam Bhaktito Yah Pathen Narah |
+Sarva Kamam Avapnoti Durga Lokam Sa Gachchhati || 9 ||
+
+Iti Sri Durgashtakam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/durgastakam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "Vishnu-sahasra-namam",
-    title: "శ్రీ విష్ణు సహస్ర నామ స్తోత్రం",
-    content: `ఓం శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ ।
+    teluguTitle: "శ్రీ విష్ణు సహస్ర నామ స్తోత్రం",
+    teluguContent: `ఓం శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ ।
 ప్రసన్నవదనం ధ్యాయేత్ సర్వవిఘ్నోపశాంతయే ॥ 1 ॥
 
 యస్యద్విరదవక్త్రాద్యాః పారిషద్యాః పరః శతమ్ ।
@@ -1714,26 +2800,677 @@ audio: `${import.meta.env.BASE_URL}audio/durgastakam.mp3`
 విసర్గ బిందు మాత్రాణి పదపాదాక్షరాణి చ
 న్యూనాని చాతిరిక్తాని క్షమస్వ పురుషోత్తమ ॥
 
-ఇతి శ్రీ మహాభారతే శతసాహస్రికాయాం సంహితాయాం వైయాసిక్యామనుశాసన పర్వాంతర్గత ఆనుశాసనిక పర్వణి, మోక్షధర్మే భీష్మ యుధిష్ఠిర సంవాదే శ్రీ విష్ణోర్దివ్య సహస్రనామ స్తోత్రం నామైకోన పంచ శతాధిక శతతమోధ్యాయః ॥
+ఇతి శ్రీ మహాభారతే శతసాహస్రికాయాం 
+సంహితాయాం వైయాసిక్యామనుశాసన పర్వాంతర్గత ఆనుశాసనిక పర్వణి, 
+మోక్షధర్మే భీష్మ యుధిష్ఠిర సంవాదే 
+శ్రీ విష్ణోర్దివ్య సహస్రనామ స్తోత్రం 
+నామైకోన పంచ శతాధిక శతతమోధ్యాయః ॥
+
 శ్రీ విష్ణు సహస్రనామ స్తోత్రం సమాప్తమ్ ॥
 ఓం తత్సత్ సర్వం శ్రీ కృష్ణార్పణమస్తు ॥`,
-audio: `${import.meta.env.BASE_URL}audio/vishnusahasranamam.mp3`
-},
 
+  englishTitle: "Sri Vishnu Sahasranama Stotram",
 
+  englishContent: `Om Shuklambharadharam Vishnum Shashivarnam Chaturbhujam |
+Prasanna Vadanam Dhyayet Sarva Vighnopashantaye || 1 ||
 
-{
+Yasya Dvirada Vaktradya Parishadyah Parah Shatam |
+Vighnam Nighnanti Satatam Vishwaksenam Tamashraye || 2 ||
+
+POORVA PEETHIKA
+
+Vyasam Vasishta Naptaram Shakteh Pautram Akalmasham |
+Parasharatmajam Vande Shukatatam Taponidhim || 3 ||
+
+Vyasaya Vishnu Roopaya Vyasa Roopaya Vishnave |
+Namo Vai Brahma Nidhaye Vasishtaya Namo Namah || 4 ||
+
+Avikaraya Shuddhaya Nityaya Paramatmane |
+Sadaika Roopa Roopaya Vishnave Sarvajishnave || 5 ||
+
+Yasya Smarana Matrena Janma Samsara Bandhanat |
+Vimuchyate Namastasmai Vishnave Prabhavishnave || 6 ||
+
+Om Namo Vishnave Prabhavishnave ||
+
+Sri Vaishampayana Uvacha
+
+Shrutva Dharma Nasheshena Pavanani Cha Sarvashah |
+Yudhishthirah Shantanavam Punarevabhyabhashata || 7 ||
+
+Yudhishthira Uvacha
+
+Kimekam Daivatam Loke Kim Vapyekam Parayanam |
+Stuvantah Kam Kamarchantah Prapnuyur Manavah Shubham || 8 ||
+
+Ko Dharmah Sarva Dharmanam Bhavatah Paramomatah |
+Kim Japan Muchyate Jantur Janma Samsara Bandhanat || 9 ||
+
+Sri Bhishma Uvacha
+
+Jagatprabhum Devadevam Anantam Purushottamam |
+Stuvan Nama Sahasrena Purushah Satatotthitah || 10 ||
+
+Tameva Charchayannityam Bhaktya Purusham Avyayam |
+Dhyayan Stuvan Namasyamshcha Yajamanas Tameva Cha || 11 ||
+
+Anadi Nidhanam Vishnum Sarvaloka Maheshwaram |
+Lokadhyaksham Stuvannityam Sarva Duhkhatigo Bhavet || 12 ||
+
+Brahmanyam Sarva Dharmajn am Lokanam Keerti Vardhanam |
+Lokanatham Mahadbhutam Sarvabhuta Bhavodbhavam || 13 ||
+
+Esha Me Sarva Dharmanam Dharmo'dhikatamo Matah |
+Yad Bhaktya Pundarikaksham Stavair Archen Narah Sada || 14 ||
+
+Paramam Yo Mahattejah Paramam Yo Mahattapah |
+Paramam Yo Mahad Brahma Paramam Yah Parayanam || 15 ||
+
+Pavitranam Pavitram Yo Mangalanam Cha Mangalam |
+Daivatam Devatanam Cha Bhutanam Yo'vyayah Pita || 16 ||
+
+Yatah Sarvani Bhutani Bhavantyadi Yugagame |
+Yasminshcha Pralayam Yanti Punareva Yugakshaye || 17 ||
+
+Tasya Loka Pradhanasya Jagannathasya Bhoopate |
+Vishnor Nama Sahasram Me Shrunu Papa Bhayapaham || 18 ||
+
+Yani Namani Gaunani Vikhyatani Mahatmanah |
+Rishibhih Parigeetani Tani Vakshyami Bhootaye || 19 ||
+
+Rishir Namnam Sahasrasya Vedavyaso Mahamunih |
+Chando'nushtup Tatha Devo Bhagavan Devakeesutah || 20 ||
+
+Amritamshoodbhavo Beejam Shaktir Devaki Nandanah |
+Trisama Hridayam Tasya Shantyarthe Viniyujyate || 21 ||
+
+Vishnum Jishnum Mahavishnum Prabhavishnum Maheshwaram |
+Aneka Roopa Daityantam Namami Purushottamam || 22 ||
+
+POORVA NYASAH
+
+Asya Sri Vishnor Divya Sahasranama Stotra Mahamantrasya |
+Sri Vedavyaso Bhagavan Rishih |
+Anushtup Chandah |
+Sri Mahavishnuh Paramatma Srimannarayano Devata |
+Amritamshoodbhavo Bhanuriti Beejam |
+Devakeenandanah Srashteti Shaktih |
+Udbhavah Kshobhano Deva Iti Paramo Mantrah |
+Shankhabhrun Nandaki Chakreeti Keelakam |
+Sharngadhanva Gadadhara Ityastram |
+Rathangapani Rakshobhya Iti Netram |
+Trisama Samagah Sameti Kavacham |
+Anandam Parabrahmeti Yonih |
+Rituh Sudarshanah Kala Iti Digbandhah |
+Sri Vishwaroopa Iti Dhyanam |
+Sri Mahavishnu Preetyarthe Sahasranama Jape Parayane Viniyogah ||
+
+KARANYASAH
+
+Vishwam Vishnur Vashatkara Ityangushthabhyam Namah |
+Amritamshoodbhavo Bhanuriti Tarjaneebhyam Namah |
+Brahmanyo Brahmakrit Brahmeti Madhyamabhyam Namah |
+Suvarnabindu Rakshobhya Iti Anamikabhyam Namah |
+Nimisho'nimishah Sragveeti Kanishthikabhyam Namah |
+Rathangapani Rakshobhya Iti Karatala Karaprushtabhyam Namah ||
+
+ANGANYASAH
+
+Suvratah Sumukhah Sookshma Iti Jnanaya Hridayaya Namah |
+Sahasramurtih Vishwatma Iti Aishwaryaya Shirase Swaha |
+Sahasrarchih Saptajihva Iti Shaktyai Shikhayai Vashat |
+Trisama Samagah Sameti Balaya Kavachaya Hum |
+Rathangapani Rakshobhya Iti Netrabhyam Vaushat |
+Sharngadhanva Gadadhara Iti Veeryaya Astraya Phat |
+Rituh Sudarshanah Kala Iti Digbandhah ||
+
+DHYANAM
+
+Ksheerodhanvat Pradeshe Shuchimani Vilasat Saikate Mauktikanam |
+Mala Kliptasanasthah Sphatika Mani Nibhair Mauktikair Manditangah |
+Shubhrair Abhrair Adabhrair Upari Virachitair Mukta Peeyusha Varshaih |
+Anandi Nah Puneeyad Arinalina Gada Shankhapani Mukundah || 1 ||
+
+Bhooh Padau Yasya Nabhir Viyad Asura Nilash Chandra Suryau Cha Netre |
+Karnav Ashah Shiro Dyaur Mukhamapi Dahanah Yasya Vasteyam Abdhih |
+Antahstham Yasya Vishwam Sura Nara Khaga Go Bhogi Gandharva Daityaih |
+Chitram Ram Ramyate Tam Tribhuvana Vapusham Vishnum Isham Namami || 2 ||
+
+Om Namo Bhagavate Vasudevaya ||
+
+Shantakaram Bhujagashayanam Padmanabham Suresham |
+Vishwadharam Gaganasadrusham Meghavarnam Shubhangam |
+Lakshmikantam Kamalanayanam Yogih Hridhyanagamyam |
+Vande Vishnum Bhavabhayaharam Sarvalokaikanatham || 3 ||
+
+Meghashyamam Peeta Kausheya Vasam |
+Srivatsankam Kaustubhodbhasitangam |
+Punyopetam Pundareekayataksham |
+Vishnum Vande Sarvalokaikanatham || 4 ||
+
+Namah Samasta Bhutanam Adi Bhutaya Bhoo Bhrute |
+Aneka Roopa Roopaya Vishnave Prabhavishnave || 5 ||
+
+Sashankha Chakram Sakerita Kundalam |
+Sapeeta Vastram Saraseeruhekshanam |
+Sahara Vakshahsthala Shobhi Kaustubham |
+Namami Vishnum Shirasa Chaturbhujam || 6 ||
+
+Chhayayam Parijatasya Hemasimhasanopari |
+Aaseenam Ambudashyamam Ayataksham Alankritam || 7 ||
+
+Chandrananam Chaturbahum Srivatsankita Vakshasam |
+Rukmini Satyabhamabhyam Sahitam Krishnam Ashraye || 8 ||
+
+PANCHA POOJA
+
+Lam Prithivyatmane Gandham Samarpayami |
+Ham Akashatmane Pushpaih Poojayami |
+Yam Vayvatmane Dhoopam Aghrapayami |
+Ram Agnyatmane Deepam Darshayami |
+Vam Amritatmane Naivedyam Nivedayami |
+Sam Sarvatmane Sarvopachara Pooja Namaskaran Samarpayami ||
+
+STOTRAM
+
+Harihi Om
+
+Vishwam Vishnur Vashatkaro Bhoota Bhavya Bhavat Prabhuh |
+Bhoota Krid Bhoota Bhrid Bhavo Bhootatma Bhoota Bhavanah || 1 ||
+
+Pootatma Paramatma Cha Muktanam Parama Gatih |
+Avyayah Purushah Sakshi Kshetrajño'kshara Eva Cha || 2 ||
+
+Yogo Yogavidam Neta Pradhana Purusheshwarah |
+Narasimha Vapuh Shriman Keshavah Purushottamah || 3 ||
+
+Sarvah Sharvah Shivah Sthanur Bhootaadir Nidhir Avyayah |
+Sambhavo Bhavano Bharta Prabhavah Prabhur Ishwarah || 4 ||
+
+Swayambhooh Shambhur Adityah Pushkaraksho Mahaswanah |
+Anadi Nidhanah Dhata Vidhata Dhatur Uttamah || 5 ||
+
+Aprameyo Hrishikesah Padmanabho'mara Prabhuh |
+Vishwakarma Manustvashta Sthavishtah Sthaviro Dhruvah || 6 ||
+
+Agrahyah Shashwato Krishno Lohitakshah Pratardanah |
+Prabhootas Trikakubdhama Pavitram Mangalam Param || 7 ||
+
+Ishanah Pranadah Prano Jyeshthah Shreshthah Prajapatih |
+Hiranyagarbho Bhoogarbho Madhavo Madhusoodanah || 8 ||
+
+Ishwaro Vikrami Dhanvi Medhavi Vikramah Kramah |
+Anuttamo Duradharshah Kritajnah Kritir Atmavan || 9 ||
+
+Sureshah Sharanam Sharma Vishwaretah Prajabhavah |
+Ahas Samvatsaro Vyalah Pratyayah Sarvadarshanah || 10 ||
+
+Ajas Sarveshwarah Siddhah Siddhih Sarvadir Achyutah |
+Vrishakapi Ameyatma Sarva Yoga Vinisrutah || 11 ||
+
+Vasur Vasumanah Satyah Samatma Sammitah Samah |
+Amoghah Pundarikaksho Vrishakarma Vrishakritih || 12 ||
+
+Rudro Bahushira Babhruh Vishwayonih Shuchishravah |
+Amritah Shashwata Sthanur Vararoho Mahatapah || 13 ||
+
+Sarvagah Sarvavid Bhanur Vishwakseno Janardanah |
+Vedo Vedavid Avyango Vedango Vedavit Kavih || 14 ||
+
+Lokadhyakshah Suradhyaksho Dharmadhyakshah Kritakritah |
+Chaturatma Chaturvyuhash Chaturdamshtrash Chaturbhujah || 15 ||
+
+Bhrajishnur Bhojanam Bhokta Sahishnur Jagadadijah |
+Anagho Vijayo Jeta Vishwayonih Punarvasuh || 16 ||
+
+Upendro Vamanah Pramshur Amoghah Shuchir Oorjitah |
+Atindrah Sangrahah Sargo Dhritatma Niyamo Yamah || 17 ||
+
+Vedyo Vaidyah Sada Yogi Veeraha Madhavo Madhuh |
+Atindriyo Mahamayo Mahotsaho Mahabalah || 18 ||
+
+Mahabuddhir Mahaveeryo Mahashaktir Mahadyutih |
+Anirdeshya Vapuh Shriman Ameyatma Mahadridhrik || 19 ||
+
+Maheshvaso Maheebharta Srinivasah Satam Gatih |
+Aniruddhah Suranando Govindo Govidam Patih || 20 ||
+
+Mareechir Damano Hamsah Suparno Bhujagottamah |
+Hiranyanabhah Sutapah Padmanabhah Prajapatih || 21 ||
+
+Amrityuh Sarvadrik Simhah Sandhata Sandhiman Sthirah |
+Ajo Durmarshanah Shasta Vishrutatma Surariha || 22 ||
+
+Gurur Gurutamo Dhama Satyah Satyaparakramah |
+Nimisho'nimishah Sragvi Vachaspatir Udaradhih || 23 ||
+
+Agraneer Gramaneeh Shriman Nyayo Neta Sameeranah |
+Sahasramurdha Vishwatma Sahasrakshah Sahasrapat || 24 ||
+
+Avartano Nivrittatma Samvritah Sampramardanah |
+Ahah Samvartako Vahnir Anilo Dharanidharah || 25 ||
+
+Suprasadah Prasannatma Vishwadrig Vishwabhug Vibhuh |
+Satkarta Satkritah Sadhur Jahnur Narayano Narah || 26 ||
+
+Asankhyeyo'prameyatma Vishishtah Shishtakrich Chuchih |
+Siddharthah Siddhasankalpah Siddhidah Siddhisadhanah || 27 ||
+
+Vrishahi Vrishabho Vishnur Vrishaparva Vrishodarah |
+Vardhano Vardhamanashcha Viviktah Shrutisagarah || 28 ||
+
+Subhujo Durdharo Vagmi Mahendro Vasudo Vasuh |
+Naikaroopo Brihadroopah Shipivishtah Prakashanah || 29 ||
+
+Ojas Tejo Dyutidharah Prakashatma Pratapanah |
+Riddhah Spashtaksharo Mantrash Chandramshur Bhaskaradyutih || 30 ||
+
+Amritamshoodbhavo Bhanuh Shashabinduh Sureshwarah |
+Aushadham Jagatah Setuh Satyadharma Parakramah || 31 ||
+
+Bhoota Bhavya Bhavannathah Pavanah Pavano'nalah |
+Kamaha Kamakrit Kantah Kamah Kamapradah Prabhuh || 32 ||
+
+Yugadikrid Yugavarto Naikamayo Mahashanah |
+Adrishyo Vyakta Roopashcha Sahasrajid Anantajit || 33 ||
+
+Ishto'vishishtah Shishteshtah Shikhandi Nahusho Vrishah |
+Krodhaha Krodhakrit Karta Vishwabahu Maheedharah || 34 ||
+
+Achyutah Prathitah Pranah Pranado Vasavan Shujah |
+Apam Nidhir Adhishthanam Apramattah Pratishthitah || 35 ||
+
+Skandah Skandadharo Dhuryo Varado Vayuvahanah |
+Vasudevo Brihadbhanur Adidevah Purandarah || 36 ||
+
+Ashokas Taranas Tarah Shoorah Shaurir Janeshwarah |
+Anukoolah Shatavartah Padmee Padmanibhekshanah || 37 ||
+
+Padmanabho'ravindakshah Padmagarbhah Shareerabhrit |
+Mahardhir Riddho Vriddhatma Mahaksho Garudadhwajah || 38 ||
+
+Atulah Sharabho Bheema Samayajno Havir Harih |
+Sarvalakshana Lakshanyo Lakshmivan Samitinjayah || 39 ||
+
+Viksharo Rohito Margo Hetur Damodarah Sahah |
+Maheedharo Mahabhago Vegavan Amitashanah || 40 ||
+
+Udbhavah Kshobhano Devah Shrigarbhah Parameshwarah |
+Karanam Karanam Karta Vikarta Gahano Guhah || 41 ||
+
+Vyavasayo Vyavasthanah Samsthanah Sthanado Dhruvah |
+Parardhih Paramaspashtas Tushtah Pushtah Shubhekshanah || 42 ||
+
+Ramo Viramo Virajo Margoneyo Nayo'nayah |
+Veerah Shaktimatam Shreshtho Dharmo Dharma Viduttamah || 43 ||
+
+Vaikunthah Purushah Pranah Pranadah Pranavah Prithuh |
+Hiranyagarbhah Shatrughno Vyapto Vayur Adhokshajah || 44 ||
+
+Rituh Sudarshanah Kalah Parameshthi Parigrahah |
+Ugrah Samvatsaro Daksho Vishramo Vishwadakshinah || 45 ||
+
+Vistarah Sthavara Sthanuh Pramanam Beejam Avyayam |
+Artho'nartho Mahakosho Mahabhogo Mahadhanah || 46 ||
+
+Anirvinnah Sthavishto Bhoor Dharma Yoopo Mahamakhah |
+Nakshatranemir Nakshatri Kshamah Kshamah Sameehanah || 47 ||
+
+Yajna Ijyo Mahejyaścha Kratuh Satram Satam Gatih |
+Sarvadarshi Vimuktatma Sarvajño Jnanam Uttamam || 48 ||
+
+Suvratah Sumukhah Sookshmah Sughoshah Sukhadah Suhrut |
+Manoharo Jitakrodho Veerabahur Vidaranah || 49 ||
+
+Swapanah Swavasho Vyapi Naikatma Naikakarmakrit |
+Vatsaro Vatsalo Vatsi Ratnagarbho Dhaneshwarah || 50 ||
+
+Dharmagub Dharmakrid Dharmee Sadasat Ksharam Aksharam |
+Avijñata Sahasramshur Vidhata Kritalakshanah || 51 ||
+
+Gabhastinemih Sattvasthah Simho Bhoota Maheshwarah |
+Adidevo Mahadevo Devesho Devabhrud Guruh || 52 ||
+
+Uttaro Gopatir Gopta Jnanagamyah Puratanah |
+Shareera Bhoota Bhrud Bhokta Kapeendro Bhooridakshinah || 53 ||
+
+Somapo'mritapah Somah Purujit Purusattamah |
+Vinayo Jayah Satyasandho Dasharhah Satvatam Patih || 54 ||
+
+Jeevo Vinayita Sakshi Mukundo'mita Vikramah |
+Ambhonidhir Anantatma Mahodadhi Shayo'ntakah || 55 ||
+
+Ajo Maharhah Swabhavyo Jitamitrah Pramodanah |
+Anando Nandano Nandah Satyadharma Trivikramah || 56 ||
+
+Maharshih Kapilacharyah Kritajño Medinipatih |
+Tripadas Tridashadhyaksho Mahashringah Kritantakrit || 57 ||
+
+Mahavaraho Govindah Sushenah Kanakangadee |
+Guhyo Gabhiro Gahano Guptash Chakra Gadadharah || 58 ||
+
+Vedhah Swango'jitah Krishno Dridhah Sankarshano'chyutah |
+Varuno Varuno Vrikshah Pushkaraksho Mahamanah || 59 ||
+
+Bhagavan Bhagaha'nandee Vanamali Halayudhah |
+Adityo Jyotir Adityah Sahishnur Gatisattamah || 60 ||
+
+Sudhanva Khandaparashur Daruno Dravinapradah |
+Divahsprik Sarvadrig Vyaso Vachaspatir Ayonijah || 61 ||
+
+Trisama Samagah Sama Nirvanam Bheshajam Bhishak |
+Sannyasakrich Chamah Shanto Nishtha Shantih Parayanam || 62 ||
+
+Shubhangah Shantidah Srashta Kumudah Kuvaleshayah |
+Gohito Gopatir Gopta Vrishabhaksho Vrishapriyah || 63 ||
+
+Anivarti Nivrittatma Sankshepta Kshemakrich Shivah |
+Srivatsavakshah Srivasah Sripatih Shrimatam Varah || 64 ||
+
+Sreedah Sreesah Srinivasah Sreenidhih Sreevibhavanah |
+Sreedharah Sreekarah Shreyah Sreeman Lokatrayashrayah || 65 ||
+
+Swakshah Swangah Shatanando Nandir Jyotir Ganeshwarah |
+Vijitatma'vidheyatma Satkeertish Chinna Sanshayah || 66 ||
+
+Udeernah Sarvatash Chakshur Aneeshah Shashwata Sthirah |
+Bhooshayo Bhooshano Bhootir Vishokah Shokanashanah || 67 ||
+
+Archishman Architah Kumbho Vishuddhatma Vishodhanah |
+Aniruddho'pratirathah Pradyumno'mita Vikramah || 68 ||
+
+Kalanemi Niha Veerah Shaurih Shoora Janeshwarah |
+Trilokatma Trilokeshah Keshavah Keshihari Harih || 69 ||
+
+Kamadevah Kamapalah Kami Kantah Kritagamah |
+Anirdeshya Vapur Vishnur Veero'nanto Dhananjayah || 70 ||
+
+Brahmanyo Brahmakrid Brahma Brahma Brahma Vivardhanah |
+Brahmavid Brahmano Brahmee Brahmajño Brahmana Priyah || 71 ||
+
+Mahakramo Mahakarma Mahateja Mahoragah |
+Mahakratur Mahayajva Mahayajño Mahahavih || 72 ||
+
+Stavyah Stavapriyah Stotram Stutih Stota Ranapriyah |
+Poornah Poorayita Punyah Punyakeertir Anamayah || 73 ||
+
+Manojavas Teerthakaro Vasureta Vasupradah |
+Vasuprado Vasudevo Vasur Vasumana Havih || 74 ||
+
+Sadgatih Satkritih Satta Sadbhootih Satparayanah |
+Shooraseno Yadushreshthah Sannivasah Suyamunah || 75 ||
+
+Bhootavaso Vasudevah Sarvasunilayo'nalah |
+Darpaha Darpado Dripto Durdharo'tha Parajitah || 76 ||
+
+Vishwamurtir Mahamurtir Deeptamurtir Amurtiman |
+Anekamurtir Avyaktah Shatamurtih Shatananah || 77 ||
+
+Eko Naikah Savah Kah Kim Yat Tat Padam Anuttamam |
+Lokabandhur Lokanatho Madhavo Bhaktavatsalah || 78 ||
+
+Suvarnavarno Hemango Varangash Chandanangadee |
+Veeraha Vishamah Shoonyo Ghritasheer Achalash Chalah || 79 ||
+
+Amani Manado Manyo Lokaswami Trilokadhrik |
+Sumedha Medhajo Dhanyah Satyamedha Dharadharah || 80 ||
+
+Tejo Vrisho Dyutidharah Sarvashastra Bhrutam Varah |
+Pragraho Nigraho Vyagro Naikashringo Gadagrajah || 81 ||
+
+Chaturmurtish Chaturbahush Chaturvyuhash Chaturgatih |
+Chaturatma Chaturbhavash Chaturveda Videkapaat || 82 ||
+
+Samavarto'nivrittatma Durjayo Duratikramah |
+Durlabho Durgamo Durgo Duravaso Durariha || 83 ||
+
+Shubhangi Lokasarangah Sutantus Tantuvardhanah |
+Indrakarma Mahakarma Kritakarma Kritagamah || 84 ||
+
+Udbhavah Sundarah Sundo Ratnanabhah Sulochanah |
+Arko Vajasanah Shringi Jayantah Sarvavijjayi || 85 ||
+
+Suvarnabindu Rakshobhyah Sarvavageeshwareshwarah |
+Mahahrado Mahagarto Mahabhooto Mahanidhih || 86 ||
+
+Kumudah Kundarah Kundah Parjanyah Pavano'nilah |
+Amritasho'mritavapuh Sarvajñah Sarvatomukhah || 87 ||
+
+Sulabhah Suvratah Siddhah Shatrujich Chatrutapanah |
+Nyagrodho'dumbaro'shwatthash Chanurandhra Nishoodanah || 88 ||
+
+Sahasrarchih Saptajihvah Saptaidhah Saptavahanah |
+Amurtir Anagho'chintyo Bhayakrid Bhayanashanah || 89 ||
+
+Anur Brihat Krishah Sthoolo Gunabhrun Nirguno Mahan |
+Adhritah Swadhritah Swasyah Pragvamsho Vamshavardhanah || 90 ||
+
+Bharabhrut Kathito Yogi Yogeeshah Sarvakamadah |
+Ashramah Shramanah Kshamah Suparno Vayuvahanah || 91 ||
+
+Dhanurdharo Dhanurvedo Dando Damayita Damah |
+Aparajitah Sarvasaho Niyanta'niyamo'yamah || 92 ||
+
+Sattvavan Sattvikah Satyah Satyadharma Parayanah |
+Abhiprayah Priyarho'rhah Priyakrit Preetivardhanah || 93 ||
+
+Vihayasa Gatir Jyotih Suruchir Hutabhug Vibhuh |
+Ravir Virochanah Suryah Savita Ravi Lochanah || 94 ||
+
+Ananto Hutabhug Bhokta Sukhado Naikajo'grajah |
+Anirvinnah Sadamarshee Lokadhishthanam Adbhutah || 95 ||
+
+Sanat Sanatanatamah Kapilah Kapir Avyayah |
+Svastidah Svastikrit Svastih Svastibhuk Svastidakshinah || 96 ||
+
+Araudrah Kundali Chakri Vikramy Oorjita Shasanah |
+Shabdatigah Shabdasahah Shishirah Sharvareekarah || 97 ||
+
+Akroorah Peshalo Daksho Dakshinah Kshaminam Varah |
+Vidvattamo Veetabhayah Punyashravana Keertanah || 98 ||
+
+Uttaranah Dushkritiha Punyo Duhswapna Nashanah |
+Veeraha Rakshanah Santo Jeevanah Paryavasthitah || 99 ||
+
+Anantaroopo'nanta Shree Jitamanyur Bhayapahah |
+Chaturashro Gabheeratma Vidisho Vyadisho Dishah || 100 ||
+
+Anadir Bhoor Bhuvo Lakshmih Suveero Ruchirangadah |
+Janano Janajanmadir Bheemo Bheema Parakramah || 101 ||
+
+Adharanilayo'dhata Pushpahasah Prajagarah |
+Oordhvagah Satpathacharah Pranadah Pranavah Panah || 102 ||
+
+Pramanam Prananilayah Pranabhrut Pranajeevanah |
+Tattvam Tattvavidekatma Janma Mrityu Jaratigah || 103 ||
+
+Bhoor Bhuvah Svas Tarus Tarah Savita Prapitamahah |
+Yajño Yajñapatir Yajva Yajñango Yajñavahanah || 104 ||
+
+Yajñabhrud Yajñakrid Yajñee Yajñabhuk Yajñasadhanah |
+Yajñantakrid Yajñaguhyam Annam Annada Eva Cha || 105 ||
+
+Atmayonih Swayamjato Vaikhanah Samagayanah |
+Devakeenandanah Srashta Kshiteeshah Papanashanah || 106 ||
+
+Shankhabhrun Nandakee Chakree Sharngadhanva Gadadharah |
+Rathangapani Rakshobhyah Sarvapraharanayudhah || 107 ||
+
+Sri Sarvapraharanayudha Om Nama Iti ||
+
+Vanamali Gadee Sharngi Shankhee Chakree Cha Nandakee |
+Sriman Narayano Vishnur Vasudevo'bhirakshatu || 108 ||
+
+Sri Vasudevo'bhirakshatu Om Nama Iti ||
+
+UTTARA PEETHIKA
+
+PHALASHRUTIH
+
+Iteedam Keertaneeyasya Keshavasya Mahatmanah |
+Namnam Sahasram Divyanam Asheshena Prakeertitam || 1 ||
+
+Ya Idam Shrunuyat Nityam Yashchapi Parikeertayet |
+Nashubham Prapnuyat Kinchit So'mutra Iha Cha Manavah || 2 ||
+
+Vedantago Brahmanah Syat Kshatriyo Vijayi Bhavet |
+Vaishyo Dhana Samriddhah Syat Shudrah Sukham Avapnuyat || 3 ||
+
+Dharmarthee Prapnuyad Dharmam Artharthee Chartham Apnuyat |
+Kaman Avapnuyat Kami Prajarthee Chapnuyat Prajam || 4 ||
+
+Bhaktiman Yah Sadotthaya Shuchis Tadgata Manasah |
+Sahasram Vasudevasya Namnam Etat Prakeertayet || 5 ||
+
+Yashah Prapnoti Vipulam Yati Pradhanyam Eva Cha |
+Achalam Shriyam Apnoti Shreyah Prapnoty Anuttamam || 6 ||
+
+Na Bhayam Kwachid Apnoti Veeryam Tejashcha Vindati |
+Bhavaty Arogo Dyutiman Bala Roopa Gunanvitah || 7 ||
+
+Rogarto Muchyate Rogad Baddho Muchyeta Bandhanat |
+Bhayan Muchyeta Bheetastu Muchyetapanna Apadah || 8 ||
+
+Durgany Atitaratyashu Purushah Purushottamam |
+Stuvan Nama Sahasrena Nityam Bhakti Samanvitah || 9 ||
+
+Vasudevashrayo Martyo Vasudeva Parayanah |
+Sarva Papa Vishuddhatma Yati Brahma Sanatanam || 10 ||
+
+Na Vasudeva Bhaktanam Ashubham Vidyate Kachit |
+Janma Mrityu Jara Vyadhi Bhayam Naivopajayate || 11 ||
+
+Imam Stavam Adheeyana Shraddha Bhakti Samanvitah |
+Yujyetatma Sukha Kshanti Shree Dhriti Smriti Keertibhih || 12 ||
+
+Na Krodho Na Cha Matsaryam Na Lobho Nashubha Matih |
+Bhavanti Kritapunyanaam Bhaktanam Purushottame || 13 ||
+
+Dyauh Sachandrarka Nakshatra Kham Disho Bhoor Mahodadhih |
+Vasudevasya Veeryena Vidhritani Mahatmanah || 14 ||
+
+Sasurasura Gandharvam Sayakshoraga Rakshasam |
+Jagad Vashe Vartatedam Krishnasya Sa Characharam || 15 ||
+
+Indriyani Mano Buddhih Sattvam Tejo Balam Dhritih |
+Vasudevatmakany Ahuh Kshetram Kshetrajña Eva Cha || 16 ||
+
+Sarvagamanam Acharah Prathamam Parikalpate |
+Acharaprabhavo Dharmo Dharmasya Prabhur Achyutah || 17 ||
+
+Rishayah Pitaro Deva Mahabhutani Dhatavah |
+Jangamajangamam Chedam Jagannarayano'dbhavam || 18 ||
+
+Yogo Jnanam Tatha Sankhyam Vidyah Shilpadikarma Cha |
+Vedah Shastrani Vijnanam Etat Sarvam Janardanat || 19 ||
+
+Eko Vishnur Mahad Bhootam Prithag Bhootany Anekashah |
+Treemlokan Vyapya Bhootatma Bhunkte Vishwabhug Avyayah || 20 ||
+
+Imam Stavam Bhagavato Vishnor Vyasena Keertitam |
+Pathed Ya Ichchet Purushah Shreyah Praptum Sukhani Cha || 21 ||
+
+Vishweshwaram Ajam Devam Jagatah Prabhum Avyayam |
+Bhajanti Ye Pushkaraksham Na Te Yanti Parabhavam || 22 ||
+
+Na Te Yanti Parabhavam Om Nama Iti ||
+
+ARJUNA UVACHA
+
+Padmapatra Vishalaksha Padmanabha Surottama |
+Bhaktanam Anuraktanam Trata Bhava Janardana || 23 ||
+
+SRI BHAGAVAN UVACHA
+
+Yo Mam Nama Sahasrena Stotum Ichchhati Pandava |
+So'ham Ekena Shlokena Stuta Eva Na Samshayah || 24 ||
+
+Stuta Eva Na Samshaya Om Nama Iti ||
+
+VYASA UVACHA
+
+Vasanad Vasudevasya Vasitam Bhuvanatrayam |
+Sarvabhoota Nivaso'si Vasudeva Namo'stu Te || 25 ||
+
+Sri Vasudeva Namo'stu Te Om Nama Iti ||
+
+PARVATY UVACHA
+
+Kenopayena Laghuna Vishnor Nama Sahasrakam |
+Pathyate Panditair Nityam Shrotum Ichchhami Prabho || 26 ||
+
+ISHWARA UVACHA
+
+Sri Rama Rama Rameti Rame Rame Manorame |
+Sahasranama Tat Tulyam Rama Nama Varanane || 27 ||
+
+Sri Rama Nama Varanana Om Nama Iti ||
+
+BRAHMA UVACHA
+
+Namo'stv Anantaya Sahasramurtaye Sahasrapadakshi Shiroru Bahave |
+Sahasranamne Purushaya Shashvate Sahasrakoti Yuga Dharine Namah || 28 ||
+
+Sri Sahasrakoti Yuga Dharine Namah Om Nama Iti ||
+
+SANJAYA UVACHA
+
+Yatra Yogeshwarah Krishno Yatra Partho Dhanurdharah |
+Tatra Shreer Vijayo Bhootir Dhruva Neetir Matir Mama || 29 ||
+
+SRI BHAGAVAN UVACHA
+
+Ananyash Chintayanto Mam Ye Janah Paryupasate |
+Tesham Nityabhiyuktanam Yogakshemam Vahamyaham || 30 ||
+
+Paritranaya Sadhunam Vinashaya Cha Dushkritam |
+Dharma Samsthapanarthaya Sambhavami Yuge Yuge || 31 ||
+
+Artah Vishannah Shithilashcha Bheetah Ghoreshu Cha Vyadhishu Vartamanah |
+Sankeertya Narayana Shabdamatram Vimukta Duhkhah Sukhino Bhavanti || 32 ||
+
+Kayena Vacha Manasendriyair Va Buddh yatmana Va Prakriteh Swabhavat |
+Karomi Yadyat Sakalam Parasmai Narayanayeti Samarpayami || 33 ||
+
+Yadakshara Padabhrashtam Matraheenam Tu Yad Bhavet |
+Tat Sarvam Kshamyatam Deva Narayana Namo'stu Te |
+Visarga Bindu Matrani Pada Pada Aksharani Cha |
+Nyoonani Chatiriktani Kshamasva Purushottama ||
+
+Iti Sri Mahabharate Shatasahasrikayam 
+Samhitayam Vaiyasikyam Anushasana Parvantargata Anushasanika Parvani 
+Mokshadharme Bhishma Yudhishthira Samvade 
+Sri Vishnor Divya Sahasranama Stotram 
+Nama Ekonapanchashadadhika Shatatamodhyayah ||
+
+Sri Vishnu Sahasranama Stotram Sampurnam ||
+
+Om Tat Sat Sarvam Sri Krishnarpanamastu ||`,
+    audio: `${import.meta.env.BASE_URL}audio/vishnusahasranamam.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "Lalitha-sahasra-namam",
-    title: "శ్రీ లలితా సహస్ర నామ స్తోత్రం",
-    content: `ఓమ్ ॥
+    teluguTitle: "శ్రీ లలితా సహస్ర నామ స్తోత్రం",
+    teluguContent: `ఓమ్ ॥
 
-అస్య శ్రీ లలితా దివ్య సహస్రనామ స్తోత్ర మహామంత్రస్య, వశిన్యాది వాగ్దేవతా ఋషయః, అనుష్టుప్ ఛందః, శ్రీ లలితా పరాభట్టారికా మహా త్రిపుర సుందరీ దేవతా, ఐం బీజం, క్లీం శక్తిః, సౌః కీలకం, మమ ధర్మార్థ కామ మోక్ష చతుర్విధ ఫలపురుషార్థ సిద్ధ్యర్థే లలితా త్రిపురసుందరీ పరాభట్టారికా సహస్ర నామ జపే వినియోగః
+అస్య శ్రీ లలితా దివ్య సహస్రనామ స్తోత్ర మహామంత్రస్య, 
+వశిన్యాది వాగ్దేవతా ఋషయః, అనుష్టుప్ ఛందః, 
+శ్రీ లలితా పరాభట్టారికా మహా త్రిపుర సుందరీ దేవతా, 
+ఐం బీజం, క్లీం శక్తిః, సౌః కీలకం, 
+మమ ధర్మార్థ కామ మోక్ష చతుర్విధ ఫలపురుషార్థ సిద్ధ్యర్థే 
+లలితా త్రిపురసుందరీ పరాభట్టారికా సహస్ర నామ జపే వినియోగః
 
 కరన్యాసః
-ఐం అంగుష్టాభ్యాం నమః, క్లీం తర్జనీభ్యాం నమః, సౌః మధ్యమాభ్యాం నమః, సౌః అనామికాభ్యాం నమః, క్లీం కనిష్ఠికాభ్యాం నమః, ఐం కరతల కరపృష్ఠాభ్యాం నమః
+ఐం అంగుష్టాభ్యాం నమః, క్లీం తర్జనీభ్యాం నమః, 
+సౌః మధ్యమాభ్యాం నమః, సౌః అనామికాభ్యాం నమః, 
+క్లీం కనిష్ఠికాభ్యాం నమః, ఐం కరతల కరపృష్ఠాభ్యాం నమః
 
 అంగన్యాసః
-ఐం హృదయాయ నమః, క్లీం శిరసే స్వాహా, సౌః శిఖాయై వషట్, సౌః కవచాయ హుం, క్లీం నేత్రత్రయాయ వౌషట్, ఐం అస్త్రాయఫట్, భూర్భువస్సువరోమితి దిగ్బంధః
+ఐం హృదయాయ నమః, క్లీం శిరసే స్వాహా, సౌః శిఖాయై వషట్, 
+సౌః కవచాయ హుం, క్లీం నేత్రత్రయాయ వౌషట్, 
+ఐం అస్త్రాయఫట్, భూర్భువస్సువరోమితి దిగ్బంధః
 
 ధ్యానం
 అరుణాం కరుణా తరంగితాక్షీం ధృతపాశాంకుశ పుష్పబాణచాపామ్ ।
@@ -2317,20 +4054,636 @@ audio: `${import.meta.env.BASE_URL}audio/vishnusahasranamam.mp3`
 శ్రీ శివా, శివశక్త్యైక్య రూపిణీ, లలితాంబికా ।
 ఏవం శ్రీలలితాదేవ్యా నామ్నాం సాహస్రకం జగుః ॥ 183 ॥
 
-॥ ఇతి శ్రీ బ్రహ్మాండపురాణే, ఉత్తరఖండే, శ్రీ హయగ్రీవాగస్త్య సంవాదే, శ్రీలలితారహస్యనామ శ్రీ లలితా రహస్యనామ సాహస్రస్తోత్ర కథనం నామ ద్వితీయోఽధ్యాయః ॥
+॥ ఇతి శ్రీ బ్రహ్మాండపురాణే, ఉత్తరఖండే, శ్రీ హయగ్రీవాగస్త్య సంవాదే, 
+శ్రీ లలితా రహస్యనామ సాహస్రస్తోత్ర కథనం నామ ద్వితీయోఽధ్యాయః ॥
 
 సింధూరారుణ విగ్రహాం త్రిణయనాం మాణిక్య మౌళిస్ఫుర-
 త్తారానాయక శేఖరాం స్మితముఖీ మాపీన వక్షోరుహామ్ ।
 పాణిభ్యా మలిపూర్ణ రత్న చషకం రక్తోత్పలం బిభ్రతీం
 సౌమ్యాం రత్నఘటస్థ రక్త చరణాం ధ్యాయేత్పరామంబికామ్ ॥`,
-audio: `${import.meta.env.BASE_URL}audio/lalitha.mp3`
-},
 
+englishTitle: "Sri Lalita Sahasranama Stotram",
+englishContent: `Om ||
 
-{
+Asya Sri Lalita Divya Sahasranama Stotra Mahamantrasya,
+Vashinyadi Vagdevata Rishayah, Anushtup Chandah,
+Sri Lalita Parabhattarika Maha Tripura Sundari Devata,
+Aim Beejam, Kleem Shaktih, Sauh Keelakam,
+Mama Dharmartha Kama Moksha Chaturvidha Phala Purushartha Siddhyarthe
+Lalita Tripurasundari Parabhattarika Sahasranama Jape Viniyogah ||
+
+KARANYASAH
+
+Aim Angushthabhyam Namah, Kleem Tarjaneebhyam Namah,
+Sauh Madhyamabhyam Namah, Sauh Anamikabhyam Namah,
+Kleem Kanishthikabhyam Namah, Aim Karatala Karaprushtabhyam Namah ||
+
+ANGANYASAH
+
+Aim Hridayaya Namah, Kleem Shirase Swaha, Sauh Shikhayai Vashat,
+Sauh Kavachaya Hum, Kleem Netratrayaya Vaushat,
+Aim Astraya Phat, Bhoor Bhuvah Suvaromiti Digbandhah ||
+
+DHYANAM
+
+Arunam Karuna Tarangitaksheem Dhruta Pashankusha Pushpabanachapam |
+Animadibhir Avrutam Mayukhaih Ahamityeva Vibhavaye Bhavaneem || 1 ||
+
+Dhyayet Padmasanastham Vikasitavadanam Padmapatrayatakshim
+Hemabham Peetavastram Karakalita Lasaddhema Padmam Varangeem |
+Sarvalankarayuktam Sakalam Abhayadam Bhaktanamram Bhavaneem
+Sri Vidyam Shantamurtim Sakala Surasutam Sarvasampat Pradatrim || 2 ||
+
+Sakunkuma Vilepanam Alikachumbi Kasturikam
+Samanda Hasitekshanam Sashara Chapa Pashankusham |
+Ashesha Janamohinim Arunamalya Bhooshojjwalam
+Japakusuma Bhasuram Japavidhau Smared Ambikam || 3 ||
+
+Sindhooraruna Vigraham Trinayanam Manikya Maulisphurat-
+Taranaayaka Shekharam Smitamukheem Aapeena Vakshoruham |
+Panibhyam Alipoorna Ratna Chashakam Raktotpalam Bibhrateem
+Soumyam Ratnaghatastha Rakta Charanam Dhyayet Paramambikam || 4 ||
+
+LAMITYADI PANCHA POOJA
+
+Lam Prithivi Tattvatmikayai Sri Lalitadevyai Gandham Parikalpayami |
+Ham Akasha Tattvatmikayai Sri Lalitadevyai Pushpam Parikalpayami |
+Yam Vayu Tattvatmikayai Sri Lalitadevyai Dhoopam Parikalpayami |
+Ram Vahni Tattvatmikayai Sri Lalitadevyai Deepam Parikalpayami |
+Vam Amrita Tattvatmikayai Sri Lalitadevyai 
+Amrita Naivedyam Parikalpayami |
+Sam Sarva Tattvatmikayai Sri Lalitadevyai 
+Tambooladi Sarvopacharan Parikalpayami ||
+
+Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah |
+Guruh Sakshat Parabrahma Tasmai Sri Gurave Namah ||
+
+Harih Om
+
+Sri Mata, Sri Maharajni, Srimat Simhasaneshwari |
+Chidagni Kundasambhoota, Devakarya Samudyata || 1 ||
+
+Udyadbhanu Sahasrabha, Chaturbahu Samanvita |
+Ragaswaroopa Pashadhya, Krodhakarankushojjwala || 2 ||
+
+Manoro Pekshukodanda, Panchatanmatra Sayaka |
+Nijaruna Prabhapoora Majjad Brahmanda Mandala || 3 ||
+
+Champakashoka Punnaga Saugandhika Lasatkacha |
+Kuruvinda Manishreni Kanat Koteera Mandita || 4 ||
+
+Ashtami Chandra Vibhr ajadalikasthala Shobhita |
+Mukha Chandra Kalankabha Mriganabhi Visheshaka || 5 ||
+
+Vadan smara Mangalya Gruhatorana Chillika |
+Vaktralakshmi Parivaha Chalan Meenabha Lochana || 6 ||
+
+Navachampaka Pushpabha Nasadanda Virajita |
+Tarakanti Tiraskari Nasabharana Bhasura || 7 ||
+
+Kadamba Manjari Klipta Karnapoora Manohara |
+Tatanka Yugaleebhoota Tapanodupa Mandala || 8 ||
+
+Padmaraga Shiladarsha Paribhavi Kapolabhuh |
+Navavidruma Bimbashrih Nyakkari Radanachchhada || 9 ||
+
+Shuddha Vidyankurakara Dwijapankti Dwayojjwala |
+Karpuraveeti Kamoda Samakarshad Digantara || 10 ||
+
+Nijasallapa Madhurya Vinirbhatsita Kachchhapi |
+Mandasmita Prabhapoora Majjat Kamesha Manasa || 11 ||
+
+Anakalita Sadrushya Chubuka Sri Virajita |
+Kameshabaddha Mangalya Sootra Shobhita Kanthara || 12 ||
+
+Kanakangada Keyoora Kamaneeya Bhujanvita |
+Ratnagraiveya Chintaka Lolamukta Phalanvita || 13 ||
+
+Kameshwara Premaratna Mani Pratipana Stani |
+Nabhyala Vala Romali Lata Phala Kuchadwayi || 14 ||
+
+Lakshya Romalata Dharata Samunneya Madhyama |
+Stanabhara Dalan Madhya Pattabandha Valitraya || 15 ||
+
+Arunaruna Kausumbha Vastra Bhaswat Kateetati |
+Ratna Kinkini Karamya Rashanadama Bhooshita || 16 ||
+
+Kamesha Jnata Saubhagya Mardavoru Dwayanvita |
+Manikya Makutakara Janudwaya Virajita || 17 ||
+
+Indragopa Parikshipta Smara Toonabha Janghika |
+Goodhagulpha Koormaprushta Jayishnu Prapadanvita || 18 ||
+
+Nakhadheedhiti Sanchhanna Namajjana Tamoguna |
+Padadwaya Prabhajala Parakruta Saroruha || 19 ||
+
+Shinjana Manimanjira Mandita Sri Padambuja |
+Marali Mandagamana, Mahalavanya Shevadhih || 20 ||
+
+Sarvaruna Anavadyangi Sarvabharana Bhooshita |
+Shivakameshwarankastha, Shiva, Swadheena Vallabha || 21 ||
+
+Sumeru Madhya Shrungastha, Srimannagara Nayika |
+Chintamani Gruhantastha, Panchabrahmasanasthita || 22 ||
+
+Mahapadmatavi Samstha, Kadamba Vanavasini |
+Sudhasagara Madhyastha, Kamakshi Kamadayini || 23 ||
+
+Devarshi Gana Sanghata Stooyamanatma Vaibhava |
+Bhandasura Vadhodyukta Shaktisena Samanvita || 24 ||
+
+Sampatkari Samaroodha Sindhura Vraja Sevita |
+Ashwaroodhadhishthitashwa Kotikoti Bhiravrita || 25 ||
+
+Chakraraja Ratharoodha Sarvayudha Parishkrita |
+Geyachakra Ratharoodha Mantrini Parisevita || 26 ||
+
+Kirichakra Ratharoodha Dandanatha Puraskruta |
+Jwalamalini Kakshipta Vahniprakara Madhyaga || 27 ||
+
+Bhandasainya Vadhodyukta Shakti Vikramaharshita |
+Nitya Parakramatopa Nireekshana Samutsuka || 28 ||
+
+Bhandaputra Vadhodyukta Balavikrama Nandita |
+Mantrinyamba Virachita Vishanga Vadhatoshita || 29 ||
+
+Vishukra Pranaharana Varahi Veeryanandita |
+Kameshwara Mukhaloka Kalpita Sri Ganeshwara || 30 ||
+
+Mahaganesha Nirbhinna Vighnayantra Praharshita |
+Bhandasurendra Nirmukta Shastra Pratyastra Varshini || 31 ||
+
+Karanguli Nakhotpanna Narayana Dashakrutih |
+Mahapashupatastragni Nirdagdhasura Sainika || 32 ||
+
+Kameshwarastra Nirdagdha Sabhandasura Shoonyaka |
+Brahmopendra Mahendr adi Devasamstuta Vaibhava || 33 ||
+
+Haranetragni Sandagdha Kama Sanjeevanaushadhih |
+Srimad Vagbhava Kootaika Swaroopa Mukhapankaja || 34 ||
+
+Kanthadhah Katiparyanta Madhyakoota Swaroopini |
+Shaktikootaika Tapanna Katyathobhaga Dharini || 35 ||
+
+Moolamantratmika, Moolakoota Traya Kalebara |
+Kulamrutaika Rasika, Kul asanketa Palini || 36 ||
+
+Kulangana, Kulantastha, Kaulini, Kulayogini |
+Akula, Samayantastha, Samayachara Tatpara || 37 ||
+
+Mooladharaika Nilaya, Brahmagranthi Vibhedini |
+Manipooranta Rudita, Vishnugranthi Vibhedini || 38 ||
+
+Ajna Chakrantaralastha, Rudragranthi Vibhedini |
+Sahasrarambujaroodha, Sudhasar abhi Varshini || 39 ||
+
+Tatillata Samaruchih, Shat Chakropari Samsthita |
+Mahashaktih, Kundalini, Bisatantu Taneeyasi || 40 ||
+
+Bhavani, Bhavanagamya, Bhavaranya Kutharika |
+Bhadrapriya, Bhadramurti, Bhaktasaubhagya Dayini || 41 ||
+
+Bhaktipriya, Bhaktigamya, Bhaktivashya, Bhayapaha |
+Shambhavi, Sharadaradhya, Sharvani, Sharmadayini || 42 ||
+
+Shankari, Srikari, Sadhvi, Sharachchandranibhanana |
+Shatodari, Shantimati, Niradhara, Niranjana || 43 ||
+
+Nirlepa, Nirmala, Nitya, Nirakara, Nirakula |
+Nirguna, Nishkala, Shanta, Nishkama, Nirupaplava || 44 ||
+
+Nityamukta, Nirvikara, Nishprapancha, Nirashraya |
+Nityashuddha, Nityabuddha, Niravadya, Nirantara || 45 ||
+
+Nishkarana, Nishkalanka, Nirupadhi, Nireeshwara |
+Neeraga, Ragamathani, Nirmada, Madanashini || 46 ||
+
+Nishchinta, Nirahankara, Nirmoha, Mohanashini |
+Nirmama, Mamat hantri, Nishpapa, Papanashini || 47 ||
+
+Nishkrodha, Krodhashamani, Nirlobha, Lobhanashini |
+Nihsamshaya, Samshayaghni, Nirbhava, Bhavanashini || 48 ||
+
+Nirvikalpa, Nirabadha, Nirbheda, Bhedanashini |
+Nirnasha, Mrityumathani, Nishkriya, Nishparigraha || 49 ||
+
+Nistula, Neelachikura, Nirapaya, Niratyaya |
+Durlabha, Durgama, Durga, Duhkhahantri, Sukhaprada || 50 ||
+
+Dushtadoora, Durachara Shamani, Doshavarjita |
+Sarvajna, Sandrakaruna, Samanadhikavarjita || 51 ||
+
+Sarvashaktimayi, Sarvamangala, Sadgatiprada |
+Sarveshwari, Sarvamayi, Sarvamantra Swaroopini || 52 ||
+
+Sarvayantratmika, Sarvatantraroopa, Manonmani |
+Maheshwari, Mahadevi, Mahalakshmi, Mrudapriya || 53 ||
+
+Maharupa, Mahapoojya, Mahapataka Nashini |
+Mahamaya, Mahasattva, Mahashaktir Maharatih || 54 ||
+
+Mahabhoga, Mah aishwarya, Mahaveerya, Mahabala |
+Mahabuddhir, Mahasiddhir, Mahayogeshwareshwari || 55 ||
+
+Mahatantra, Mahamantra, Mahayantra, Mahasana |
+Mahayaga Kramaradhya, Mahabhairava Poojita || 56 ||
+
+Maheshwara Mahakalpa Mahatandava Sakshini |
+Mahakamesha Mahishi, Mahatripura Sundari || 57 ||
+
+Chatushshashtyupacharadhya, Chatushshashti Kalamayi |
+Maha Chatushshashti Koti Yogini Gana Sevita || 58 ||
+
+Manuvidya, Chandravidya, Chandramandala Madhyaga |
+Charurupa, Charuhasa, Charuchandra Kaladhara || 59 ||
+
+Charachara Jagannatha, Chakraraja Niketana |
+Parvati, Padmanayana, Padmaraga Samaprabha || 60 ||
+
+Panchapretasanasina, Panchabrahma Swaroopini |
+Chinmayi, Paramananda, Vijnana Ghanaroopini || 61 ||
+
+Dhyanadhyatru Dhyeyaroopa, Dharmadharma Vivarjita |
+Vishwaroopa, Jagarini, Swapanti, Taijasatmika || 62 ||
+
+Supta, Prajnatmika, Turya, Sarvavastha Vivarjita |
+Srushtikartri, Brahmaroopa, Goptri, Govindaroopini || 63 ||
+
+Samharini, Rudraroopa, Tirodhanakareeshwari |
+Sadashivanugrahada, Panchakrutya Parayana || 64 ||
+
+Bhanumandala Madhyastha, Bhairavi, Bhagamalini |
+Padmasana, Bhagavati, Padmanabha Sahodari || 65 ||
+
+Unmesha Nimishotpanna Vipanna Bhuvanavalih |
+Sahasrasheershavadana, Sahasrakshi, Sahasrapat || 66 ||
+
+Abrahma Keetajanani, Varnashrama Vidhayini |
+Nijajnarupa Nigama, Punyapunya Phalaprada || 67 ||
+
+Shruti Seemanta Sindhooreekruta Padabja Dhoolika |
+Sakalagama Sandoha Shuktisamputa Mauktika || 68 ||
+
+Purusharthaprada, Poorna, Bhogini, Bhuvaneshwari |
+Ambika, Anadi Nidhana, Haribrahmendra Sevita || 69 ||
+
+Narayani, Nadarupa, Namarupa Vivarjita |
+Hreemkari, Hreemati, Hrudya, Heyopadeya Varjita || 70 ||
+
+Rajarajarchita, Rajni, Ramya, Rajeevalochana |
+Ranjani, Ramani, Rasya, Ranat Kinkini Mekhala || 71 ||
+
+Rama, Rakenduvadana, Ratiroopa, Ratipriya |
+Rakshakari, Rakshasaghni, Rama, Ramanalampata || 72 ||
+
+Kamya, Kamakalaroopa, Kadamba Kusumapriya |
+Kalyani, Jagateekanda, Karunarasa Sagara || 73 ||
+
+Kalavati, Kalalapa, Kanta, Kadambari Priya |
+Varada, Vamanayana, Varuneemada Vihwala || 74 ||
+
+Vishwadhika, Vedavedya, Vindhyachala Nivasini |
+Vidhatri, Vedajanani, Vishnumaya, Vilasini || 75 ||
+
+Kshetraswaroopa, Kshe treshi, Kshetra Kshetrajna Palini |
+Kshaya Vruddhi Vinirmukta, Kshetrapala Samarchita || 76 ||
+
+Vijaya, Vimala, Vandya, Vandaru Janavatsala |
+Vagvadini, Vamakeshi, Vahn imandala Vasini || 77 ||
+
+Bhaktimat Kalpalatika, Pashupasha Vimochani |
+Samhritashesha Pashanda, Sadachara Pravartika || 78 ||
+
+Tapatrayagni Santapta Samahladana Chandrika |
+Taruni, Tapasaradhya, Tanumadhya, Tamopaha || 79 ||
+
+Chiti, Tatpadalakshyartha, Chideka Rasaroopini |
+Swatmanandaleebhoota Brahmadyananda Santatih || 80 ||
+
+Para, Pratyakchiti Roopa, Pashyanti, Paradevata |
+Madhyama, Vaikhariroopa, Bhaktamanasa Hamsika || 81 ||
+
+Kameshwara Prananadi, Krutajna, Kamapoojita |
+Shringara Rasasampoorna, Jaya, Jalandharasthita || 82 ||
+
+Odyana Peethanilaya, Bindumandala Vasini |
+Rahoyaga Kramaradhya, Rahastarpana Tarpita || 83 ||
+
+Sadyah Prasadini, Vishwasakshini, Sakshiv arjita |
+Shadanga Devata Yukta, Shadgunya Paripoorita || 84 ||
+
+Nityaklinna, Nirupama, Nirvana Sukhadayini |
+Nitya, Shodashikaroopa, Srikanthardha Shareerini || 85 ||
+
+Prabhavati, Prabharupa, Prasiddha, Parameshwari |
+Moolaprakritir Avyakta, Vyakta Avyakta Swaroopini || 86 ||
+
+Vyapini, Vividhakara, Vidya Avidya Swaroopini |
+Mahakamesha Nayana Kumudahlada Kaumudi || 87 ||
+
+Bhaktaharda Tamobheda Bhanumad Bhanu Santatih |
+Shivadooti, Shiv aradhya, Shivamurti, Shivankari || 88 ||
+
+Shivapriya, Shivapara, Shishteshta, Shishtapoojita |
+Aprameya, Swaprakasha, Manovacham Agochara || 89 ||
+
+Chichchakti, Chetanaroopa, Jadashakti, Jad atmika |
+Gayatri, Vyahruti, Sandhya, Dwijabrunda Nishe vita || 90 ||
+
+Tattvasana, Tattvamayi, Panchakoshantarasthita |
+Nisseema Mahima, Nityayauvana, Madashalini || 91 ||
+
+Madaghoornita Raktakshi, Madapatala Gandabhooh |
+Chandana Dravadig dhangi, Champeya Kusuma Priya || 92 ||
+
+Kushala, Komalakara, Kurukulla, Kuleshwari |
+Kulakundalaya, Kaula Margatatpara Sevita || 93 ||
+
+Kumara Gananathamba, Tushtih, Pushtih, Matih, Dhrutih |
+Shantih, Swastimati, Kantih, Nandini, Vighnanashini || 94 ||
+
+Te jovati, Trinayana, Lolakshi Kamarupini |
+Malini, Hamsini, Mata, Malayachala Vasini || 95 ||
+
+Sumukhi, Nalini, Subhruh, Shobhana, Suranayika |
+Kalakanthi, Kantimati, Kshobhini, Sookshmaroopini || 96 ||
+
+Vajreshwari, Vamadevi, Vayo Avastha Vivarjita |
+Siddheshwari, Siddhavidya, Siddhamata, Yashaswini || 97 ||
+
+Vishuddhi Chakranilaya, Araktavarna, Trilochana |
+Khatwangadi Praharana, Vadanaika Samanvita || 98 ||
+
+Payasannapriya, Tvakstha, Pashuloka Bhayankari |
+Amrutadi Mahashakti Samvruta, Dakineshwari || 99 ||
+
+Anahatabja Nilaya, Shyamabha, Vadanadvaya |
+Damsh trojjwala, Akshamaladhidhara, Rudhira Samsthita || 100 ||
+
+Kalaratryadi Shaktyoghavruta, Snigdhodana Priya |
+Mahaveerendra Varada, Rakin yamba Swaroopini || 101 ||
+
+Manipoorabja Nilaya, Vadanatraya Samyuta |
+Vajradhikayudhopeta, Damaryadibhir Avruta || 102 ||
+
+Raktavarna, Mamsanishtha, Gudanna Preetamanasa |
+Samasta Bhaktasukhada, Lakinyamba Swaroopini || 103 ||
+
+Swadhishthanambu Jagata, Chaturvaktra Manohara |
+Shooladyayudha Sampanna, Peetavarna, Atigarvita || 104 ||
+
+Medonishtha, Madhuprita, Bandinyadi Samanvita |
+Dadhyannasakta Hrudaya, Kakini Roopadh arini || 105 ||
+
+Mooladharambujaroodha, Panchavaktra, Asthisamsthita |
+Ankushadi Praharana, Varadadi Nishe vita || 106 ||
+
+Mudgaudanasakta Chitta, Sakinyamba Swaroopini |
+Ajna Chakrabjanilaya, Shuklavarna, Shadanana || 107 ||
+
+Majjasamstha, Hamsavati Mukhya Shakti Samanvita |
+Haridrannaika Rasika, Hakini Roopadharini || 108 ||
+
+Sahasradala Padmastha, Sarvavarnopa Shobhita |
+Sarvayudhadhara, Shukla Samsthita, Sarvatomukhi || 109 ||
+
+Sarvaudana Pritachitta, Yakinyamba Swaroopini |
+Swaha, Swadha, Amati, Medha, Shrutih, Smritih, Anuttama || 110 ||
+
+Punyakeertih, Punyalabhya, Punyashravana Keertana |
+Pulomajarchita, Bandhamochani, Bandhuralaka || 111 ||
+
+Vimarsharoopini, Vidya, Viyadadi Jagatprasuh |
+Sarvavyadhi Prashamani, Sarvamrityu Nivarini || 112 ||
+
+Agraganya, Achintyarupa, Kalikalmasha Nashini |
+Katyayani, Kalah antri, Kamalaksha Nishevita || 113 ||
+
+Tamboola Poorita Mukhi, Dadimi Kusumaprabha |
+Mrigakshi, Mohini, Mukhya, Mrudani, Mitrarupini || 114 ||
+
+Nityatrupta, Bhaktanidhih, Niyantri, Nikhileshwari |
+Maitryadi Vasanalabhya, Mahapralaya Sakshini || 115 ||
+
+Parashaktih, Paran ishta, Prajnana Ghanaroopini |
+Madhveepanalasa, Matta, Matrika Varna Roopini || 116 ||
+
+Mahakailasa Nilaya, Mrunala Mrududor lata |
+Mahaniya, Dayamurti, Mahasamrajya Shalini || 117 ||
+
+Atmavidya, Mahavidya, Srividya, Kamasevita |
+Sri Shodashakshari Vidya, Trikoota, Kamakotika || 118 ||
+
+Kataksha Kinkareebhoota Kamala Kotisevita |
+Shirahsthita, Chandranibha, Phalasthendra Dhanuhprabha || 119 ||
+
+Hrudayastha, Raviprakhya, Trikonantara Deepika |
+Dakshayani, Daityahantri, Dakshayajna Vinashini || 120 ||
+
+Darandolita Deerghakshi, Darahasojjwal anmukhi |
+Gurumurti, Gunanidhi, Gomata, Guhajanmabhooh || 121 ||
+
+Deveshi, Dandanitistha, Daharakasha Roopini |
+Pratipan Mukhya Rakanta Tithimandala Poojita || 122 ||
+
+Kalatmika, Kalanatha, Kavyalapa Vinodini |
+Sachamara Rama Vani Savya Dakshina Sevita || 123 ||
+
+Adishakti, Ameya, Atma, Parama, Pavanakrutih |
+Anekakoti Brahmanda Janani, Divyavigraha || 124 ||
+
+Kleemkari, Kevala, Guhya, Kaivalya Padadayini |
+Tripura, Trijagadvandya, Trimurti, Tridasheshwari || 125 ||
+
+Tryakshari, Divyagandhadya, Sindhoora Tilakanchita |
+Uma, Shailendrat anaya, Gauri, Gandharva Sevita || 126 ||
+
+Vishwagarbha, Swarnagarbha, Avarada Vagadhishwari |
+Dhyanagamya, Aparichchhedya, Jnanada, Jnanavigraha || 127 ||
+
+Sarvavedanta Samvedya, Satyananda Swaroopini |
+Lopamudrarchita, Leelaklupta Brahmanda Mandala || 128 ||
+
+Adrishya, Drishyarahita, Vijnatri, Vedyavarjita |
+Yogini, Yogada, Yogya, Yogananda, Yugandhara || 129 ||
+
+Ichchashakti Jnanashakti Kriyashakti Swaroopini |
+Sarvadhara, Supratishtha, Sadasad Roopadharini || 130 ||
+
+Ashtamurti, Rajajaitri, Lokayatra Vidhayini |
+Ekakini, Bhoomaroopa, Nirdvaita, Dvaitavarjita || 131 ||
+
+Annada, Vasuda, Vruddha, Brahmatmaikya Swaroopini |
+Bruhati, Brahmani, Brahmi, Brahmananda, Balipriya || 132 ||
+
+Bhasharoopa, Bruhatsena, Bhavabhava Vivarjita |
+Sukharadhya, Shubhakari, Shobhana Sulabhagatih || 133 ||
+
+Rajarajeshwari, Rajyadayini, Rajyavallabha |
+Rajatkrupa, Rajapeetha Niveshita Nijashritah || 134 ||
+
+Rajyalakshmih, Koshanatha, Chaturanga Baleshwari |
+Samrajyadayini, Satyasandha, Sag aramekhala || 135 ||
+
+Deekshita, Daityashamani, Sarvaloka Vashankari |
+Sarvarthadatri, Savitri, Sachchidananda Roopini || 136 ||
+
+Deshakala Aparichchhinna, Sarvaga, Sarvamohini |
+Saraswati, Shastramayi, Guhamba, Guhyarupini || 137 ||
+
+Sarvopadhi Vinirmukta, Sadashiva Pativrata |
+Sampradayeshwari, Sadhvi, Gurumandala Roopini || 138 ||
+
+Kulotteerna, Bhagaradhya, Maya, Madhumati, Mahee |
+Ganamba, Guhyakaradhya, Komalangi, Gurupriya || 139 ||
+
+Swatantra, Sarvatan treshi, Dakshinamurti Roopini |
+Sanakadi Samaradhya, Shivajnana Pradayini || 140 ||
+
+Chitkala, Anandak alika, Premaroopa, Priyamkari |
+Namaparayana Preeta, Nandividya, Nateshwari || 141 ||
+
+Mithya Jagadadhishthana, Muktida, Muktirupini |
+Lasyapriya, Layakari, Lajja, Rambhadi Vandita || 142 ||
+
+Bhavadava Sudhavrushtih, Paparanya Davanala |
+Daurbhagya Toola Vatoola, Jaradhwanta Raviprabha || 143 ||
+
+Bhagyabdhichandrika, Bhaktachittakeki Ghanaghana |
+Rogaparvata Dambholi, Mrityudaru Kutharika || 144 ||
+
+Maheshwari, Mahakali, Mahagrasa, Mahashana |
+Aparna, Chandika, Chandamunda Asura Nishoodini || 145 ||
+
+Ksharaksharatmika, Sarvalokeshi, Vishwadharini |
+Trivargadatri, Subhaga, Tryambaka, Trigunatmika || 146 ||
+
+Swargapavargada, Shuddha, Japapushpa Nibhakrutih |
+Ojovati, Dyutidhara, Yajnarupa, Priyavrata || 147 ||
+
+Duraradhya, Duradarsha, Patali Kusumapriya |
+Mahati, Merunilaya, Mandara Kusumapriya || 148 ||
+
+Veeraradhya, Viradroopa, Viraja, Vishwatomukhi |
+Pratyagroopa, Parakasha, Pranada, Pranaroopini || 149 ||
+
+Martanda Bhairavaradhya, Mantrini Nyastarajyadhooh |
+Tripureshi, Jayatsena, Nistraigunya, Parapara || 150 ||
+
+Satyajnana Anandarupa, Samar asya Parayana |
+Kapardini, Kalamala, Kamadhuk, Kamarupini || 151 ||
+
+Kalanidhih, Kavyakala, Rasajna, Rasashevadhih |
+Pushta, Puratana, Poojya, Pushkara, Pushkarekshana || 152 ||
+
+Paramjyotih, Parandhama, Param anuh, Paratpara |
+Pashahasta, Pashahantri, Param mantra Vibhedini || 153 ||
+
+Moorta, Amoorta, Anityatrupta, Muni Manasa Hamsika |
+Satyavrata, Satyaroopa, Sarv antaryamini, Sati || 154 ||
+
+Brahmani, Brahmajanani, Bahuroopa, Budharchita |
+Prasavitri, Prachanda Ajna, Pratishtha, Prakatakrutih || 155 ||
+
+Praneshwari, Pranadatri, Panchashat Peetharoopini |
+Vishrunkhala, Viviktastha, Veeramata, Viyatprasuh || 156 ||
+
+Mukunda, Mukti Nilaya, Moolavigraha Roopini |
+Bhavajna, Bhavaroghni, Bhavachakra Pravartini || 157 ||
+
+Chhandassara, Shastr asara, Mantrasara, Talodari |
+Udarakeerti, Uddamavaibhava, Varnaroopini || 158 ||
+
+Janmamrityu Jaratapta Jana Vishranti Dayini |
+Sarvopanishad Udgushta, Shantyatita Kalatmika || 159 ||
+
+Gambheera, Gaganantastha, Garvita, Ganalolupa |
+Kalpanarahita, Kashtha, Kanta, Kantardha Vigraha || 160 ||
+
+Karyakarana Nirmukta, Kamakeli Tarangita |
+Kanat Kanaka Tatanka, Leelavigraha Dharini || 161 ||
+
+Ajakshaya Vinirmukta, Mugdha, Kshipraprasadini |
+Antarmukha Samaradhya, Bahirmukha Sudurlabha || 162 ||
+
+Trayi, Trivarga Nilaya, Tristha, Tripuramalini |
+Niramaya, Nir alamba, Swatmarama, Sudhasrutih || 163 ||
+
+Samsarapanka Nimagna Samuddharana Pandita |
+Yajnapriya, Yajnakartri, Yajamana Swaroopini || 164 ||
+
+Dharmadhara, Dhanadhyaksha, Dhanadhanya Vivardhini |
+Viprapriya, Vipraroopa, Vishwabhramana Karini || 165 ||
+
+Vishwagrasa, Vidrumabha, Vaishnavi, Vishnuroopini |
+Ayonih, Yoninilaya, Kootastha, Kularoopini || 166 ||
+
+Veeragoshthipriya, Veera, Naishkarmya, Nadarupini |
+Vijnana Kalana, Kalya, Vidagdha, Baindavasana || 167 ||
+
+Tattvadhika, Tattvamayi, Tattvamartha Swaroopini |
+Samaganapriya, Soumya, Sadashiva Kutumbini || 168 ||
+
+Savyapasavya Margastha, Sarvapadvi Nivarini |
+Swastha, Swabhavamadhura, Dheera, Dheera Samarchita || 169 ||
+
+Chaitanyarghya Samaradhya, Chaitanya Kusumapriya |
+Sadodita, Sadatushta, Tarunaditya Patala || 170 ||
+
+Dakshina, Dakshinaradhya, Darasmera Mukhambuja |
+Kaulini, Kevala, Anarghya, Kaivalya Padadayini || 171 ||
+
+Stotrapriya, Stutimati, Shrutisamstuta Vaibhava |
+Manaswini, Manavati, Maheshi, Mangalakrutih || 172 ||
+
+Vishwamata, Jagaddhatri, Vishalakshi, Viragini |
+Pragalbha, Paramodara, Paramoda, Manomayi || 173 ||
+
+Vyomakeshi, Viman astha, Vajrini, Vamakeshwari |
+Panchayajnapriya, Panchapreta Manchadhishayini || 174 ||
+
+Panchami, Panchabhuteshi, Pancha Sankhyopacharini |
+Shashwati, Shashwataishwarya, Sharmada, Shambhumohini || 175 ||
+
+Dhara, Dharasuta, Dhanya, Dharmini, Dharmavardhini |
+Lokatita, Gunatita, Sarvatita, Shamatmika || 176 ||
+
+Bandhooka Kusuma Prakhya, Bala, Leelavinodini |
+Sumangali, Sukhakari, Suveshadhya, Suvasini || 177 ||
+
+Suv asinyarchanaprita, Shobhana, Shuddhamanasa |
+Bindu Tarpana Santushta, Poorvaja, Tripurambika || 178 ||
+
+Dashamudra Samaradhya, Tripura Srivashankari |
+Jnanamudra, Jnanagamya, Jnanajney a Swaroopini || 179 ||
+
+Yonimudra, Trikhandeshi, Trigunamba, Trikonaga |
+Anaghadbhuta Charitra, Vanchitartha Pradayini || 180 ||
+
+Abhyasatishaya Jnata, Shadadhwatita Roopini |
+Avyaja Karunamoorti, Ajnanadhwanta Deepika || 181 ||
+
+Abalagopa Vidita, Sarvanullanghya Shasana |
+Sri Chakrarajanilaya, Srimat Tripura Sundari || 182 ||
+
+Sri Shiva, Shivashaktyaikya Swaroopini, Lalitambika |
+Evam Sri Lalitadevya Namnam Sahasrakam Jaguh || 183 ||
+
+Iti Sri Brahmandapurane, Uttarakhande, Sri Hayagrivagastya Samvade,
+Sri Lalita Rahasyanama Sahasra Stotra Kathanam Nama Dviteeyo'dhyayah ||
+
+Sindhooraruna Vigraham Trinayanam Manikya Maulisphurat-
+Taranayaka Shekharam Smitamukheem Aapeena Vakshoruham |
+Panibhyam Alipoorna Ratna Chashakam Raktotpalam Bibhrateem
+Soumyam Ratnaghatastha Rakta Charanam Dhyayet Paramambikam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/lalitha.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "kanakadhara-stotram",
-    title: "కనకధారా స్తోత్రం",
-    content: `వందే వందారు మందారమిందిరానందకందలమ్ ।
+    teluguTitle: "కనకధారా స్తోత్రం",
+    teluguContent: `వందే వందారు మందారమిందిరానందకందలమ్ ।
 అమందానందసందోహ బంధురం సింధురాననమ్ ॥
 
 అంగం హరేః పులకభూషణమాశ్రయంతీ
@@ -2441,14 +4794,137 @@ audio: `${import.meta.env.BASE_URL}audio/lalitha.mp3`
 సువర్ణధారాస్తోత్రం యచ్ఛంకరాచార్య నిర్మితమ్ ।
 త్రిసంధ్యం యః పఠేన్నిత్యం స కుబేరసమో భవేత్ ॥
 
-ఇతి శ్రీమత్పరమహంసపరివ్రాజకాచార్యస్య శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య శ్రీమచ్ఛంకరభగవతః కృతౌ కనకధారాస్తోత్రం సంపూర్ణమ్ ।`,
-audio: `${import.meta.env.BASE_URL}audio/kanakadhara.mp3`
-},
+ఇతి శ్రీమత్పరమహంసపరివ్రాజకాచార్యస్య 
+శ్రీగోవిందభగవత్పూజ్యపాదశిష్యస్య శ్రీమచ్ఛంకరభగవతః 
+కృతౌ కనకధారాస్తోత్రం సంపూర్ణమ్ ।`,
 
-{
+englishTitle: "Kanakadhara Stotram",
+englishContent: `Vande Vandaru Mandaram Indirananda Kandalam |
+Amandananda Sandoha Bandhuram Sindhurananam ||
+
+Angam Hareh Pulakabhooshanam Ashrayantee
+Bhrunganganeva Mukulabharanam Tamalam |
+Angeekrutakhila Vibhootir Apanga Leela
+Mangalya Dastu Mama Mangala Devatayah || 1 ||
+
+Mugdha Muhur Vidadhatee Vadane Murareh
+Prema Trapa Pranihitani Gatagatani |
+Mala Drushor Madhukareeva Mahotpa le Ya
+Sa Me Shriyam Dishatu Sagara Sambhavayah || 2 ||
+
+Ameel itaksham Adhigamya Muda Mukundam
+Ananda Kandam Anim esham Ananga Tantram |
+Aakekara Sthita Kaneenika Pakshma Netram
+Bhootyai Bhaven Mama Bhujanga Shayang anayah || 3 ||
+
+Bahvantare Madhujitah Shrita Kaustubhe Ya
+Haravaleeva Harineelamayi Vibhati |
+Kamaprada Bhagavato'pi Kataksha Mala
+Kalyanam Avahatu Me Kamalalayayah || 4 ||
+
+Kalambudali Lalitorasi Kaitabharer
+Dharadhare Sphurati Ya Tadidanganeva |
+Matus Samasta Jagatam Mahaneeya Moortih
+Bhadrani Me Dishatu Bhargava Nandanayah || 5 ||
+
+Praptam Padam Prathamatah Khalu Yat Prabhavat
+Mangalya Bhaji Madhumathini Manmathena |
+Mayyapatet Tad Iha Mantharam Ikshanardham
+Mandalasam Cha Makaralaya Kanyakayah || 6 ||
+
+Vishwam arendra Pada Vibhrama Dana Daksham
+Ananda Hetur Adhikam Muravidvisho'pi |
+Ishannishidatu Mayi Kshanam Ikshanartham
+Indeevarodara Sahodaram Indiray ah || 7 ||
+
+Ishta Vishishta Matayo'pi Yaya Dayardra
+Drishtya Trivishtapa Padam Sulabham Labhante |
+Drishtih Prahrushta Kamalodara Deeptir Ishtam
+Pushtim Krusheeshta Mama Pushkara Vishtarayah || 8 ||
+
+Dadyad Dayanupavano Dravinambu Dhara
+Masminn Akinchana Vihanga Shishau Vishanne |
+Dushkarma Gharmam Apaneeya Chiraya Dooram
+Narayana Pranayinee Nayanambu Vahah || 9 ||
+
+Geer Devateti Garudadhwaja Sundareeti
+Shakambhareeti Shashishekharavallabheti |
+Srushti Sthiti Pralaya Kelishu Samsth itayai
+Tasyai Namah Tribhuvanaika Guroh Tarunyai || 10 ||
+
+Shrutyai Namo'stu Shubhakarma Phala Prasootyai
+Ratyai Namo'stu Ramaneeya Gunarnavayai |
+Shaktyai Namo'stu Shatapatra Niketanayai
+Pushtyai Namo'stu Purushottama Vallabhayai || 11 ||
+
+Namo'stu Naleeka Nibhananayai
+Namo'stu Dugdhodadhi Janmabhoomyai |
+Namo'stu Somamruta Sodarayai
+Namo'stu Narayana Vallabhayai || 12 ||
+
+Namo'stu Hemambuja Peethikayai
+Namo'stu Bhumandala Nayikayai |
+Namo'stu Devadidayaparayai
+Namo'stu Sharngayudha Vallabhayai || 13 ||
+
+Namo'stu Devyai Bhrugu Nandanayai
+Namo'stu Vishnor Urasi Sthitayai |
+Namo'stu Lakshmyai Kamalalayayai
+Namo'stu Damodara Vallabhayai || 14 ||
+
+Namo'stu Kantyai Kamalekshanayai
+Namo'stu Bhootyai Bhuvana Prasootyai |
+Namo'stu Devadibhir Architayai
+Namo'stu Nandatmaja Vallabhayai || 15 ||
+
+Sampatkarani Sakalendriya Nandanani
+Samrajya Dana Vibhavani Saroruhakshi |
+Tvad Vand anani Duritoddharanodyatani
+Mameva Matar Anisham Kalayantu M anye || 16 ||
+
+Yat Kataksha Samupasana Vidhih
+Sevakasya Sakalartha Sampadah |
+Santanoti Vachananga Manasaih
+Tvam Murari Hridayeshwareem Bhaje || 17 ||
+
+Sarasija Nilaye Sar oja Haste
+Dhavalatam Amshuka Gandha Malya Shobhe |
+Bhagavati Hari Vallabhe Manojne
+Tribhuvana Bhootikari Praseeda Mahyam || 18 ||
+
+Digghastibhih Kanaka Kumbha Mukhavasrushta
+Svarvahini Vimala Charu Jala Plutangim |
+Pratar Namami Jagatam Jananim Ashesha
+Lokadhinatha Gruhinim Amrutabdhi Putreem || 19 ||
+
+Kamale Kamalaksha Vallabhe Tvam
+Karunapoora Tarangitair Apangaih |
+Avalokaya Mam Akinch ananam
+Prathamam Patram Akrutrimam Dayayah || 20 ||
+
+Stuvanti Ye Stutibhir Amoobhir Anvaham
+Trayimayeem Tribhuvana Mataram Ramam |
+Gunadhika Gurutara Bhagya Bhaginah
+Bhavanti Te Bhuvi Budha Bhavita Ashayah || 21 ||
+
+Suvarnadhara Stotram Yach Shankaracharya Nirm itam |
+Trisandhyam Yah Pathen Nityam Sa Kubera Samo Bhavet ||
+
+Iti Srimat Paramahamsa Parivrajakacharyasya
+Sri Govinda Bhagavat Poojyapada Shishyasya
+Srimachchankara Bhagavatah Krutau
+Kanakadhara Stotram Sampoornam ||`,
+    audio: `${import.meta.env.BASE_URL}audio/kanakadhara.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "varahi-kavacham",
-    title: "వారాహీ కవచం",
-    content: `అస్య శ్రీవారాహీకవచస్య త్రిలోచన ఋషిః, అనుష్టుప్ ఛందః, శ్రీవారాహీ దేవతా, ఓం బీజం, గ్లౌం శక్తిః, స్వాహేతి కీలకం, మమ సర్వశత్రునాశనార్థే జపే వినియోగః ॥
+    teluguTitle: "వారాహీ కవచం",
+    teluguContent: `అస్య శ్రీవారాహీకవచస్య త్రిలోచన ఋషిః, 
+    అనుష్టుప్ ఛందః, శ్రీవారాహీ దేవతా, 
+    ఓం బీజం, గ్లౌం శక్తిః, స్వాహేతి కీలకం, 
+    మమ సర్వశత్రునాశనార్థే జపే వినియోగః ॥
 
 ధ్యానమ్ ।
 ధ్యాత్వేంద్రనీలవర్ణాభాం చంద్రసూర్యాగ్నిలోచనామ్ ।
@@ -2497,13 +4973,68 @@ audio: `${import.meta.env.BASE_URL}audio/kanakadhara.mp3`
 తథాంగమేవ వారాహీ రక్షా రక్షాతి సర్వదా ॥ 15 ॥
 
 ఇతి శ్రీరుద్రయామలతంత్రే శ్రీ వారాహీ కవచమ్ ॥`,
-audio: `${import.meta.env.BASE_URL}audio/varahikavacham.mp3`
-},
 
-{
+englishTitle: "Varahi Kavacham",
+englishContent: `Asya Sri Varahi Kavachasyа Trilochana Rishih,
+Anushtup Chhandah, Sri Varahi Devata,
+Om Beejam, Glaum Shaktih, Swaha Iti Keelakam,
+Mama Sarva Shatru Nashanarthe Jape Viniyogah ॥
+
+Dhyanam ।
+Dhyatvendraneela Varnabham Chandra Suryagni Lochanam ।
+Vidhi Vishnu Harendr adi Matru Bhairava Sevitam ॥ 1 ॥
+
+Jvalan Mani Gana Prokta Makutam Avilambitam ।
+Astra Shastrani Sarvani Tattat Karyochitani Cha ॥ 2 ॥
+
+Etaih Samastair Vividh am Bibhrateem Musalam Halam ।
+Patva Himsran Hi Kavacham Bhukti Mukti Phalapradam ॥ 3 ॥
+
+Pathet Trisandhyam Rakshartham Ghora Shatru Nivrittidam ।
+Vartali Me Shirah Patu Ghorahi Phalam Uttamam ॥ 4 ॥
+
+Netre Varaha Vadana Patu Karnau Tathanjani ।
+Ghranam Me Rundhini Patu Mukham Me Patu Jambhini ॥ 5 ॥
+
+Patu Me Mohini Jihvam Stambhini Kantham Adarat ।
+Skandhau Me Panchami Patu Bhujau Mahisha Vahana ॥ 6 ॥
+
+Simharudha Karau Patu Kuchau Krishna Mriganchita ।
+Nabhim Cha Shankhini Patu Prishtha Deshe Tu Chakrini ॥ 7 ॥
+
+Khadgam Patu Cha Katyam Me Medhram Patu Cha Khedini ।
+Gudam Me Krodhini Patu Jaghanam Stambhini Tatha ॥ 8 ॥
+
+Chandocchandash Choruyugmam Januni Shatru Mardini ।
+Jangha Dvayam Bhadrakali Mahakali Cha Gulphayoh ॥ 9 ॥
+
+Padadyanguli Paryantam Patu Chonmatta Bhairavi ।
+Sarvangam Me Sada Patu Kala Sankarshini Tatha ॥ 10 ॥
+
+Yuktayukta Sthitam Nityam Sarva Papat Pramuchyate ।
+Sarve Samarthya Samyuktam Bhakta Rakshana Tatparam ॥ 11 ॥
+
+Samasta Devata Sarvam Savyam Vishnoh Purardhane ।
+Sarva Shatru Vinashaya Shoolina Nirm itam Pura ॥ 12 ॥
+
+Sarva Bhakta Janashritya Sarva Vidvesha Samhatih ।
+Varahi Kavacham Nityam Trisandhyam Yah Pathen Narah ॥ 13 ॥
+
+Tatha Vidham Bhuta Gana Na Sprishanti Kadachana ।
+Apadah Shatru Choradi Graha Doshash Cha Sambhavah ॥ 14 ॥
+
+Mata Putram Yatha Vatsam Dhen uh Pakshm eva Lochanam ।
+Tathangam Eva Varahi Raksha Rakshati Sarvada ॥ 15 ॥
+
+Iti Sri Rudrayamale Tantre Sri Varahi Kavacham ॥`,
+    audio: `${import.meta.env.BASE_URL}audio/varahikavacham.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "shani-stotram",
-    title: "శని స్తోత్రం",
-    content: `నమః కృష్ణాయ నీలాయ శిఖిఖండనిభాయ చ ।
+    teluguTitle: "శని స్తోత్రం",
+    teluguContent: `నమః కృష్ణాయ నీలాయ శిఖిఖండనిభాయ చ ।
 నమో నీలమధూకాయ నీలోత్పలనిభాయ చ ॥ 1 ॥
 
 నమో నిర్మాంసదేహాయ దీర్ఘశ్రుతిజటాయ చ ।
@@ -2535,13 +5066,48 @@ audio: `${import.meta.env.BASE_URL}audio/varahikavacham.mp3`
 
 త్వయాఽవలోకితాస్తేఽపి నాశం యాంతి సమూలతః ।
 ప్రసాదం కురు మే సౌరే ప్రణత్వాహిత్వమర్థితః ॥ 11 ॥`,
-    audio: `${import.meta.env.BASE_URL}audio/shani_stotram.mp3`
-},
 
-{
+englishTitle: "Shani Stotram",
+englishContent: `Namah Krishnaya Neelaya Shikhi Khandanibhaya Cha ।
+Namo Neela Madhukaya Neelotpala Nibhaya Cha ॥ 1 ॥
+
+Namo Nirmamsa Dehaya Deergha Shruti Jataya Cha ।
+Namo Vishala Netraya Shushkodara Bhayanaka ॥ 2 ॥
+
+Namah Paurusha Gatraya Sthoola Romaya Te Namah ।
+Namo Nityam Kshudhartaya Nitya Truptaya Te Namah ॥ 3 ॥
+
+Namo Ghoraya Raudraya Bhishanaya Karaline ।
+Namo Deerghaya Shushkaya Kala Damshtra Namo'stu Te ॥ 4 ॥
+
+Namaste Ghora Roopaya Durnireekshyaya Te Namah ।
+Namaste Sarva Bhakshaya Valeemukha Namo'stu Te ॥ 5 ॥
+
+Soorya Putra Namaste'stu Bhaswaro Bhaya Dayine ।
+Adhodrishte Namaste'stu Samvartaka Namo'stu Te ॥ 6 ॥
+
+Namo Manda Gate Tubhyam Nishprabhaya Namo Namah ।
+Tapasa Jnana Dehaya Nitya Yoga Rataya Cha ॥ 7 ॥
+
+Jnana Chakshur Namaste'stu Kashyapatmaja Soonave ।
+Tushto Dadasi Rajyam Tvam Kruddho Harasi Tat Kshanat ॥ 8 ॥
+
+Devasura Manushyashcha Siddha Vidyadhoragah ।
+Tvaya Avalokitassoure Dainyam Ashu Vrajanti Te ॥ 9 ॥
+
+Brahma Shakro Yamashchaiva Munayah Sapta Tarakah ।
+Rajya Bhrashtah Patantiha Tava Drishtya Avalokitah ॥ 10 ॥
+
+Tvaya Avalokitaste'pi Nasham Yanti Samoolatah ।
+Prasadam Kuru Me Soure Pranatva Ahi Tvam Arthitah ॥ 11 ॥`,
+    audio: `${import.meta.env.BASE_URL}audio/shani_stotram.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "makuta-dharana",
-    title: "మకుట ధారణ సర్గ పారాయణం",
-    content: `బ్రహ్మణా నిర్మితం పూర్వం కిరీటం రత్నశోభితమ్ |
+    teluguTitle: "మకుట ధారణ సర్గ పారాయణం",
+    teluguContent: `బ్రహ్మణా నిర్మితం పూర్వం కిరీటం రత్నశోభితమ్ |
 అభిషిక్తః పురా యేన మనుస్తం దీప్తతేజసమ్ || 1 ||
 
 తస్యాన్వవాయే రాజానః క్రమాద్యేనాభిషేచితాః |
@@ -2552,13 +5118,27 @@ audio: `${import.meta.env.BASE_URL}audio/varahikavacham.mp3`
 
 కిరీటేన తతః పశ్చాద్వసిష్ఠేన మహాత్మనా |
 ఋత్విగ్భిర్భూషణైశ్చైవ సమయోక్ష్యత రాఘవః || 4 ||`,
-    audio: `${import.meta.env.BASE_URL}audio/makuta_dharana.mp3`
-},
 
-{
+englishTitle: "Makuta Dharana Sarga Parayanam",
+englishContent: `Brahmana Nirmitam Poorvam Kireetam Ratna Shobhitam ।
+Abhishiktah Pura Yena Manum Tam Deepta Tejasam ॥ 1 ॥
+
+Tasyanvavaye Rajanah Kramad Yenabhishechitah ।
+Sabhayam Hema Klruptayam Shobhitayam Maha Dhanaih ॥ 2 ॥
+
+Ratnair Nana Vidhaiś Chaiva Chitritayam Su Shobhanaih ।
+Nana Ratna Maye Peethe Kalpayitva Yathavidhi ॥ 3 ॥
+
+Kireetena Tatah Pashchad Vasishtena Mahatmana ।
+Ritvigbhir Bhooshanaiś Chaiva Samayokshyata Raghavah ॥ 4 ॥`,
+    audio: `${import.meta.env.BASE_URL}audio/makuta_dharana.mp3`,
+  },
+// ============================================================================================================================================== 
+
+  {
     id: "laxmi-ashtotram",
-    title: "శ్రీ మహా లక్ష్మీ అష్టోత్తర శత నామావళి",
-    content: `ఓం ప్రకృత్యై నమః
+    teluguTitle: "శ్రీ మహా లక్ష్మీ అష్టోత్తర శత నామావళి",
+    teluguContent: `ఓం ప్రకృత్యై నమః
 ఓం వికృత్యై నమః
 ఓం విద్యాయై నమః
 ఓం సర్వభూత హితప్రదాయై నమః
@@ -2678,10 +5258,132 @@ audio: `${import.meta.env.BASE_URL}audio/varahikavacham.mp3`
 ఓం భువనేశ్వర్యై నమః (108)
 
 ఇతి శ్రీలక్ష్మ్యష్టోత్తరశతనామావళి సమాప్తమ్.`,
-    audio: `${import.meta.env.BASE_URL}audio/laxmi_ashtotram.wav`
-},
+
+englishTitle: "Sri Maha Lakshmi Ashtottara Shatanamavali",
+englishContent: `Om Prakrityai Namah
+Om Vikrityai Namah
+Om Vidyayai Namah
+Om Sarvabhuta Hitapradayai Namah
+Om Shraddhayai Namah
+Om Vibhutyai Namah
+Om Surabhyai Namah
+Om Paramatmikayai Namah
+Om Vache Namah
+Om Padmalayai Namah (10)
+
+Om Padmayai Namah
+Om Shuchaye Namah
+Om Swahayai Namah
+Om Swadhayai Namah
+Om Sudhayai Namah
+Om Dhanyayai Namah
+Om Hiranmayyai Namah
+Om Lakshmyai Namah
+Om Nityapushtayai Namah
+Om Vibhavaryai Namah (20)
+
+Om Adityai Namah
+Om Dityai Namah
+Om Deeptayai Namah [Deepayai Namah]
+Om Vasudhayai Namah
+Om Vasudharinyai Namah
+Om Kamalayai Namah
+Om Kantayai Namah
+Om Kamakshyai Namah
+Om Ksheeroda Sambhavayai Namah
+Om Anugraha Parayai Namah (30)
+
+Om Buddhaye Namah
+Om Anaghayai Namah
+Om Harivallabhayai Namah
+Om Ashokayai Namah
+Om Amritayai Namah
+Om Deeptayai Namah [Deepayai Namah]
+Om Lokashoka Vinashinyai Namah
+Om Dharmanilayai Namah
+Om Karunayai Namah
+Om Lokamatre Namah (40)
+
+Om Padmapriyayai Namah
+Om Padmahastayai Namah
+Om Padmakshyai Namah
+Om Padmasundaryai Namah
+Om Padmodbhavayai Namah
+Om Padmamukhyai Namah
+Om Padmanabhapriyayai Namah
+Om Ramayai Namah
+Om Padmamaladhar ayai Namah
+Om Devyai Namah (50)
+
+Om Padminyai Namah
+Om Padmagandhinyai Namah
+Om Punyagandhayai Namah
+Om Suprasannayai Namah
+Om Prasadabhimukhyai Namah
+Om Prabhayai Namah
+Om Chandravad anayai Namah
+Om Chandrayai Namah
+Om Chandrasahodaryai Namah
+Om Chaturbhujayai Namah (60)
+
+Om Chandrarupayai Namah
+Om Indirayai Namah
+Om Indusheetalayai Namah
+Om Ahlada Jananyai Namah
+Om Pushtyai Namah
+Om Shivayai Namah
+Om Shivakaryai Namah
+Om Satyai Namah
+Om Vimalayai Namah
+Om Vishwajananyai Namah (70)
+
+Om Tushtaye Namah
+Om Daridrya Nashinyai Namah
+Om Preeti Pushkarinyai Namah
+Om Shantayai Namah
+Om Shukla Malyambarayai Namah
+Om Shriyai Namah
+Om Bhaskaryai Namah
+Om Bilva Nilayai Namah
+Om Vararohayai Namah
+Om Yashaswinyai Namah (80)
+
+Om Vasundharayai Namah
+Om Udarangayai Namah
+Om Harinyai Namah
+Om Hemamalinyai Namah
+Om Dhanadhanya Karyai Namah
+Om Siddhaye Namah
+Om Straina Saumyayai [Sada Saumyayai] Namah
+Om Shubhapradayai Namah
+Om Nripaveshmagatayai Namah
+Om Nand ayai Namah (90)
+
+Om Varalakshmyai Namah
+Om Vasupradayai Namah
+Om Shubhayai Namah
+Om Hiranya Prakarayai Namah
+Om Samudra Tanayayai Namah
+Om Jayayai Namah
+Om Mangalayai Devyai Namah
+Om Vishnu Vakshahsthala Sthitayai Namah
+Om Vishnupatnyai Namah
+Om Prasannakshyai Namah (100)
+
+Om Narayana Samashritayai Namah
+Om Daridrya Dhwamsinyai Namah
+Om Sarvopadrava Varinyai Namah
+Om Navadurgayai Namah
+Om Mahakalyai Namah
+Om Brahma Vishnu Shivatmikayai Namah
+Om Trikala Jnana Sampannayai Namah
+Om Bhuvaneshwaryai Namah (108)
+
+Iti Sri Lakshy Ashtottara Shata Namavali Samaptam.`,
+    audio: `${import.meta.env.BASE_URL}audio/laxmi_ashtotram.wav`,
+  },
+// ============================================================================================================================================== 
+
 ];
-
-
 
 export default stotras;
